@@ -1,6 +1,7 @@
 
 # Parts and Tools
-Parts: 
+
+## Parts (order one per feeder):
 * Sparkfun 
   + Arduino Pro: https://www.sparkfun.com/products/10915 
   + Header pins for the Arduino Pro: https://www.sparkfun.com/products/10007 
@@ -17,10 +18,42 @@ Parts:
   + Enclosure
   + Depositor wheel
 
-Tools:
+## Tools:
 * FTDI cable for programming the boards: https://www.sparkfun.com/products/9718 
 * LiPo charger for recharging LiPo batteries (you may need more than one of these): https://www.sparkfun.com/products/10217 or https://www.adafruit.com/products/1905 
 * SD card reader: https://www.sparkfun.com/products/11609 (though some computers come with them)
+* Jumper wires: https://www.sparkfun.com/products/12796
+
+
+# Build the Hardware
+
+1. Solder headers on to Arduino Pro
+1. Create motor driver circuit on data logging board.
+  + FIXME: Need step-by-step here with drawing
+1. Attach motor.
+  + FIXME: Show wiring
+1. 
+
+# Build the Software
+
+1. Install Arduino IDE 1.6.4 or later: https://www.arduino.cc/en/Main/Software
+  + Attach the Arduino Pro to the computer via the FTDI cable. 
+  + Set the serial port in Arduino IDE (Tools -> Port)
+  + Set the board in the Arduino IDE (Arduino Pro)
+  + Set the processor (Atmega328, 5V, 16MHz)
+1. Clone the source code from github: https://github.com/eleciawhite/fed/
+1. Put the folders in the library directory in your IDE's library directory
+  + FIXME: link to Adafruit site showing how
+1. Open the sketch (fed-arduino.ino) in the Arduino IDE.
+1. Build and upload the code.
+
+# Test
+(FIXME: describe how it should work)
+
+# Troubleshooting
+
+# Power Considerations 
+
 
 
 
