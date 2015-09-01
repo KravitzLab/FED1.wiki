@@ -9,6 +9,8 @@
   + LiPo boost circuit: https://www.sparkfun.com/products/10255 
   + 6 mAh LiPo battery: https://www.sparkfun.com/products/8484 
   + Motor driver: https://www.sparkfun.com/products/315 
+  + Photo Interrupter: https://www.sparkfun.com/products/9299
+  + Photo Interrupter board: https://www.sparkfun.com/products/9322
 * Adafruit
   + Datalogging shield with on-board RTC:  https://www.adafruit.com/products/1141 
   + SD card: https://www.adafruit.com/products/102
@@ -23,6 +25,8 @@
 * LiPo charger for recharging LiPo batteries (you may need more than one of these): https://www.sparkfun.com/products/10217 or https://www.adafruit.com/products/1905 
 * SD card reader: https://www.sparkfun.com/products/11609 (though some computers come with them)
 * Jumper wires: https://www.sparkfun.com/products/12796
+* Header pins: FIXME 
+* 4.7k ohm resistors: http://www.amazon.com/E-Projects-4-7k-Resistors-Watt-Pieces/dp/B00BWYS6ZY
 
 
 # Build the Hardware
@@ -32,7 +36,11 @@
   + FIXME: Need step-by-step here with drawing
 1. Attach motor.
   + FIXME: Show wiring
-1. 
+1. Put together photo interrupter
+  + FIXME
+
+# Enclosure
+1. 3d print: FIXME list pieces
 
 # Build the Software
 
