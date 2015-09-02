@@ -60,11 +60,13 @@
 1. Build and upload the code.
 
 # Test
-(FIXME: describe how it should work)
+If the photo interrupter is not blocked, the system will move the motor until it is blocked (ideally with a pellet of food). The system logs the time and number of pellets dispensed to the SD card. Note that the file name is that the file is written to is at the top of the Arduino sketch (.ino file).
+ 
+If the photo interrupter is blocked, the system will go to sleep to preserve battery, waking up with the bean is no longer blocked.
 
 # Troubleshooting
+FIXME
 
-# Power Considerations 
 
 
 
