@@ -7,3 +7,6 @@ The system uses a photo interrupter to detect if a pellet is available, dispensi
 [[Build Instructions]]
 
 [[Power Considerations]]
+
+### Software architecture block diagram
+![software block diagram](https://github.com/eleciawhite/fed/blob/master/doc/arduino-software-architecture.jpg)
