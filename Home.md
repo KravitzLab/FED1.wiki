@@ -5,4 +5,5 @@ The FED systems is to intended to be an open source feeding system. Existing fee
 The system uses a photo interrupter to detect if a pellet is available, dispensing a new pellet via motor if none is currently available. Time and quantity of pellets dispensed are written to an SD card for long term tracking.
 
 [[Build Instructions]]
+
 [[Power Considerations]]
