@@ -6,9 +6,6 @@
   + Arduino Pro: https://www.sparkfun.com/products/10915 
   + Header pins for the Arduino Pro: https://www.sparkfun.com/products/10007 
   + 7 segment display: https://www.sparkfun.com/products/11442 
-  + LiPo boost circuit: https://www.sparkfun.com/products/10255 
-  + 6 mAh LiPo battery: https://www.sparkfun.com/products/8484 
-  + Motor driver: https://www.sparkfun.com/products/315 
   + Photo Interrupter: https://www.sparkfun.com/products/9299
   + Photo Interrupter board: https://www.sparkfun.com/products/9322
 * Adafruit
@@ -16,6 +13,9 @@
   + SD card: https://www.adafruit.com/products/102
   + Stepper motor: https://www.adafruit.com/products/858 
   + External power button: https://www.adafruit.com/products/482
+  + Motor shield *v2*: https://www.adafruit.com/product/1438
+  + LiPo boost circuit and recharger: https://www.adafruit.com/products/2465
+  + 6600 mAh LiPo: https://www.adafruit.com/products/353
 * 3d printed parts
   + Motor housing: https://tinkercad.com/things/jNIRJIfYwno
   + Motor mounted pellet dispensing disk: https://tinkercad.com/things/0PSvEwvKk3p
@@ -28,16 +28,14 @@
 
 ## Tools:
 * FTDI cable for programming the boards: https://www.sparkfun.com/products/9718 
-* LiPo charger for recharging LiPo batteries (you may need more than one of these): https://www.sparkfun.com/products/10217 or https://www.adafruit.com/products/1905 
 * SD card reader: https://www.sparkfun.com/products/11609 (though some computers come with them)
 * Jumper wires: https://www.sparkfun.com/products/12796
 * Header pins: https://www.sparkfun.com/products/116
 * 4.7k ohm resistors: http://www.amazon.com/E-Projects-4-7k-Resistors-Watt-Pieces/dp/B00BWYS6ZY
 
 # Build the Hardware
-1. Solder headers on to Arduino Pro
-1. Create motor driver circuit on data logging board.
-  + FIXME: Need step-by-step here with drawing
+1. Solder headers on to Arduino Pro, datalogging shield, and motor shield.
+1. Connect 5V to motor shield voltage terminal
 1. Attach motor.
   + FIXME: Show wiring
 1. Put together photo interrupter
@@ -60,12 +58,10 @@
 1. Build and upload the code.
 
 # Test
-If the photo interrupter is not blocked, the system will move the motor until it is blocked (ideally with a pellet of food). The system logs the time and number of pellets dispensed to the SD card. Note that the file name is that the file is written to is at the top of the Arduino sketch (.ino file).
+If the photo interrupter is not blocked, the system will move the motor until it is blocked (ideally with a pellet of food). The system logs the time and number of pellets dispensed to the SD card. Note that the file name is at the top of the Arduino sketch (.ino file).
  
 If the photo interrupter is blocked, the system will go to sleep to preserve battery, waking up with the bean is no longer blocked.
 
-# Troubleshooting
-FIXME
 
 
 
