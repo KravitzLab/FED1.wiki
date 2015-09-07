@@ -38,20 +38,19 @@
 # Build the Hardware
 1. Solder headers on to Arduino Pro, datalogging shield, and motor shield.
 1. Connect 5V to motor shield voltage terminal block. (As the boost circuit delivers clean 5V, we put it in the 5V pin. However, the motor shield either wants external power or VIN so does not use the 5V power. You can do the connection with wire jumper.)
-1. Attach motor to the M3 and M4 block. The wiring should be orange, pink, red, blue, yellow (it can start at either side of the terminal, red must be in the center).
-1. Put together photo interrupter
-  + FIXME
-1. Connect all three shields together. 
-1. Attach the photo interrupter to power and ground FIXME 
-1. Attach the display to power and ground FIXME
-
+1. Attach motor to the M3 and M4 terminal block. The wiring should be orange, pink, red, blue, yellow (it can start at either side of the terminal, red must be in the center).
+![Motor Shield Connections](https://github.com/eleciawhite/fed/blob/master/doc/photos/irPhotoInterrupter.JPG)
+1. Put together photo interrupter.
+![IR Photo Interrupter ](https://github.com/eleciawhite/fed/blob/master/doc/photos/irPhotoInterrupter.JPG)
+1. Connect all three shields together. The order does not matter. 
+1. Attach the photo interrupter to power (3V or 5V pin) and ground. Attach the signal to D2 on the board stack.
+1. Attach the display to power and ground (3V or 5V pin) and ground. Attach the signal to D9 on the board stack
 
 # Enclosure
 1. 3d print pieces
 1. FIXME: Description of how they go together
 
 # Build the Software
-
 1. Install Arduino IDE 1.6.4 or later: https://www.arduino.cc/en/Main/Software
   + Attach the Arduino Pro to the computer via the FTDI cable. 
   + Set the serial port in Arduino IDE (Tools -> Port)
@@ -60,12 +59,13 @@
 1. Clone the source code from github: https://github.com/eleciawhite/fed/
 1. Put the folders in the library directory in your IDE's library directory. If you are unfamiliar, see Adafruit's [tutorial on installing libraries](https://learn.adafruit.com/adafruit-all-about-arduino-libraries-install-use/arduino-libraries).
 1. Open the sketch (fed-arduino.ino) in the Arduino IDE.
-1. Build and upload the code.
+1. Build the code.
+1. Upload the code to the Arduino Pro with the FTDI cable. Note: make sure this is not plugged into the battery. If you need to modify code while running the system (or you want to see the serial debug output for trouble shooting, remove the red wire from the FTDI cable and power the system with the battery (or other power supply).
 
 # Test
 If the photo interrupter is not blocked, the system will move the motor until it is blocked (ideally with a pellet of food). The system logs the time and number of pellets dispensed to the SD card. Note that the file name is at the top of the Arduino sketch (.ino file).
  
-If the photo interrupter is blocked, the system will go to sleep to preserve battery, waking up with the bean is no longer blocked.
+If the photo interrupter is blocked, the system will go to sleep to preserve battery, waking up with the pellet no longer blocks the beam.
 
 
 
