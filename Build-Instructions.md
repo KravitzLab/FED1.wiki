@@ -46,6 +46,8 @@
 1. Attach the photo interrupter to power (3V or 5V pin) and ground. Attach the signal to D2 on the board stack.
 1. Attach the display to power and ground (3V or 5V pin) and ground. Attach the signal to D9 on the board stack
 
+![Wiring Connections](https://github.com/eleciawhite/fed/blob/master/doc/arduino-wiring-connection.jpg)
+
 # Enclosure
 1. 3d print pieces
 1. FIXME: Description of how they go together
