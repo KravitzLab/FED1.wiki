@@ -5,6 +5,8 @@
 * Sparkfun 
   + Arduino Pro: https://www.sparkfun.com/products/10915 
   + Header pins for the Arduino Pro: https://www.sparkfun.com/products/10007 
+  + Header pins for the motor shield: https://www.sparkfun.com/products/11417
+  + Header pins for the datalogging shield: https://www.sparkfun.com/products/11417
   + 7 segment display: https://www.sparkfun.com/products/11442 
   + Photo Interrupter: https://www.sparkfun.com/products/9299
   + Photo Interrupter board: https://www.sparkfun.com/products/9322
