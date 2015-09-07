@@ -39,7 +39,7 @@
 1. Solder headers on to Arduino Pro, datalogging shield, and motor shield.
 1. Connect 5V to motor shield voltage terminal block. (As the boost circuit delivers clean 5V, we put it in the 5V pin. However, the motor shield either wants external power or VIN so does not use the 5V power. You can do the connection with wire jumper.)
 1. Attach motor to the M3 and M4 terminal block. The wiring should be orange, pink, red, blue, yellow (it can start at either side of the terminal, red must be in the center).
-![Motor Shield Connections](https://github.com/eleciawhite/fed/blob/master/doc/photos/irPhotoInterrupter.JPG)
+![Motor Shield Connections](https://github.com/eleciawhite/fed/blob/master/doc/photos/motorShieldConnections.JPG)
 1. Put together photo interrupter.
 ![IR Photo Interrupter ](https://github.com/eleciawhite/fed/blob/master/doc/photos/irPhotoInterrupter.JPG)
 1. Connect all three shields together. The order does not matter. 
