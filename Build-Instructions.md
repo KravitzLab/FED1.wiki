@@ -50,7 +50,7 @@
 
 # Enclosure
 1. 3d print pieces
-![FED exploded view](https://github.com/KravitzLab/fed/blob/master/doc/FED_Exploded_5Jun2016.pdf)
+![FED exploded view](https://github.com/KravitzLab/fed/blob/master/doc/FED_explodedview.PNG)
 1. FIXME: Description of how they go together
 
 # Build the Software
