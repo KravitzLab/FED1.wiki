@@ -19,14 +19,14 @@
   + LiPo boost circuit and recharger: https://www.adafruit.com/products/2465
   + 6600 mAh LiPo: https://www.adafruit.com/products/353
 * 3d printed parts
-  + Motor housing: https://tinkercad.com/things/gPyx71lRdRw
-  + Motor mounted pellet dispensing disk: https://tinkercad.com/things/0PSvEwvKk3p
+  + Motor housing: https://tinkercad.com/things/kj87BsQymAr
+  + Motor mount: https://tinkercad.com/things/gPyx71lRdRw
+  + Rotating disk: https://tinkercad.com/things/0PSvEwvKk3p
   + Food silo: https://tinkercad.com/things/fotAfTuPkaH
   + Food silo lid: https://tinkercad.com/things/kS7x3wCyeBI
   + Pellet well: https://tinkercad.com/things/h8nVbG5je6i
-  + Back: https://tinkercad.com/things/5MDzj4jic3p
-  + Cover: https://tinkercad.com/things/9hafdu1rk2e
-  + Base: https://tinkercad.com/things/kj87BsQymAr
+  + Back Cover: https://tinkercad.com/things/2SrzjWa2a9X
+  + Front Cover: https://tinkercad.com/things/9hafdu1rk2e
 
 ## Tools:
 * FTDI cable for programming the boards: https://www.sparkfun.com/products/9718 
