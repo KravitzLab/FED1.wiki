@@ -7,7 +7,7 @@
   + Header pins for the Arduino Pro: https://www.sparkfun.com/products/10007 
   + Header pins for the motor shield: https://www.sparkfun.com/products/11417
   + Header pins for the datalogging shield: https://www.sparkfun.com/products/11417
-  + 7 segment display: https://www.sparkfun.com/products/11442 
+  + 7 segment display: https://www.sparkfun.com/products/11442 (note: current model no longer uses display for power savings)
   + Photo Interrupter: https://www.sparkfun.com/products/9299
   + Photo Interrupter board: https://www.sparkfun.com/products/9322
 * Adafruit
