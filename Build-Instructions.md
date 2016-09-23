@@ -7,9 +7,8 @@
   + Header pins for the Arduino Pro: https://www.sparkfun.com/products/10007 
   + Header pins for the motor shield: https://www.sparkfun.com/products/11417
   + Header pins for the datalogging shield: https://www.sparkfun.com/products/11417
-  + 7 segment display: https://www.sparkfun.com/products/11442 (note: current model no longer uses display for power savings)
-  + Photo Interrupter: https://www.sparkfun.com/products/9299
-  + Photo Interrupter board: https://www.sparkfun.com/products/9322
+  + Photo Interrupter (GP1A57HRJ00F): https://www.sparkfun.com/products/9299
+  + Photo Interrupter breakout board: https://www.sparkfun.com/products/9322
 * Adafruit
   + Datalogging shield with on-board RTC:  https://www.adafruit.com/products/1141 
   + SD card: https://www.adafruit.com/products/102
@@ -17,7 +16,8 @@
   + External power button: https://www.adafruit.com/products/482
   + Motor shield *v2*: https://www.adafruit.com/product/1438
   + LiPo boost circuit and recharger: https://www.adafruit.com/products/2465
-  + 6600 mAh LiPo: https://www.adafruit.com/products/353
+  + 44000 mAh LiPo: https://www.adafruit.com/products/354
+  + **note: an alternative supplier for shipments outside of the US (http://www.all-battery.com/Li-Ion186503.7V4400mAhBattery-31000.aspx)
 * 3d printed parts
   + Motor housing: https://tinkercad.com/things/kj87BsQymAr
   + Motor mount: https://tinkercad.com/things/gPyx71lRdRw
@@ -30,7 +30,6 @@
 
 ## Tools:
 * FTDI cable for programming the boards: https://www.sparkfun.com/products/9718 
-* SD card reader: https://www.sparkfun.com/products/11609 (though some computers come with them)
 * Jumper wires: https://www.sparkfun.com/products/12796
 * Header pins: https://www.sparkfun.com/products/116
 * 4.7k ohm resistors: http://www.amazon.com/E-Projects-4-7k-Resistors-Watt-Pieces/dp/B00BWYS6ZY
