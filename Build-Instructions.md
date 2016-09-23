@@ -32,6 +32,11 @@
 * Jumper wires: https://www.sparkfun.com/products/12796
 * Header pins: https://www.sparkfun.com/products/116
 * 4.7k ohm resistors: http://www.amazon.com/E-Projects-4-7k-Resistors-Watt-Pieces/dp/B00BWYS6ZY
+* Pan head phillips sheet metal screw, No 6 size, 1/4" length: http://www.mcmaster.com/#90184a120/=14ao2aq
+* Pan head phillips sheet metal screw, No 2 size, 1/4" length: http://www.mcmaster.com/#90184a050/=14ao1x7
+* Nylon 100 degree flat head slotted machine screw, 4-40 thread, 1" length: http://www.mcmaster.com/#90241a253/=14ao2m3
+* Nylon hex nut, 4-40 thread size: http://www.mcmaster.com/#94812a200/=14ao32r
+
 
 # Build the Hardware
 1. Solder headers on to Arduino Pro, datalogging shield, and motor shield.
