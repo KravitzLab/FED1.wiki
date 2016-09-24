@@ -43,7 +43,7 @@
 ![FED assembly view](https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20Assembly.PNG)
 
 # Assemble the Hardware
-Latest assembly protocol (updated 09-24-16): https://github.com/KravitzLab/FED/blob/master/doc/FED%20Protocol%20092416.docx
+Latest assembly protocol (updated 09-24-16): https://github.com/KravitzLab/FED/raw/master/doc/FED%20Protocol%20092416.docx
 
 ![Wiring Connections](https://github.com/eleciawhite/fed/blob/master/doc/arduino-wiring-connection.jpg)
 
