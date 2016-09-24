@@ -9,7 +9,7 @@ The system uses a photo interrupter to detect if a pellet is available, dispensi
 [[Power Considerations]]
 
 ### Assembly
-![software block diagram](https://github.com/KravitzLab/FED/blob/master/doc/photos/FEDfront2.jpg)
+![software block diagram](https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20front2.jpg)
 
 ### Hardware architecture block diagram
 ![software block diagram](https://github.com/KravitzLab/FED/blob/master/doc/arduino-wiring-connection.jpg)
