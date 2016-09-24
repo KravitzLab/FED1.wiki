@@ -25,7 +25,8 @@
   + Food silo lid: https://tinkercad.com/things/bUB8rbBhjrF
   + Pellet funnel: https://tinkercad.com/things/1blFZQajEW2
   + Back Cover: https://tinkercad.com/things/7vJoiiLiyuI
-  + Front Cover: https://tinkercad.com/things/1R9PFkXCdUP
+  + Front Cover: https://tinkercad.com/things/1R9PFkXCdUP  
+** All design files are also available to download together here: http://www.thingiverse.com/thing:1787971
 
 ## Tools:
 * FTDI cable for programming the boards: https://www.sparkfun.com/products/9718 
