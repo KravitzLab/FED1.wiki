@@ -16,7 +16,7 @@
   + External power button: https://www.adafruit.com/products/482
   + Motor shield *v2*: https://www.adafruit.com/product/1438
   + LiPo boost circuit and recharger: https://www.adafruit.com/products/2465
-  + 44000 mAh LiPo: https://www.adafruit.com/products/354 (note: an alternative supplier for shipments outside of the US: http://www.all-battery.com/Li-Ion186503.7V4400mAhBattery-31000.aspx)
+  + 4400 mAh LiPo: https://www.adafruit.com/products/354 (note: an alternative supplier for shipments outside of the US: http://www.all-battery.com/Li-Ion186503.7V4400mAhBattery-31000.aspx)
 * 3d printed parts
   + FED housing: https://tinkercad.com/things/7KE1aGJ8mQC
   + Motor mount: https://tinkercad.com/things/bLlJiq2F1ZJ
