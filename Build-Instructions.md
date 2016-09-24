@@ -42,8 +42,8 @@
 1. 3d print pieces
 ![FED assembly view](https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20Assembly.PNG)
 
-# Assemble the Hardware [FIXME]
-Latest protocol (updated 09-24-16): https://github.com/KravitzLab/FED/blob/master/FED%20Protocol.docx
+# Assemble the Hardware
+Latest assembly protocol (updated 09-24-16): https://github.com/KravitzLab/FED/blob/master/doc/FED%20Protocol%20092416.docx
 
 ![Wiring Connections](https://github.com/eleciawhite/fed/blob/master/doc/arduino-wiring-connection.jpg)
 
