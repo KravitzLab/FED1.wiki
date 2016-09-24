@@ -40,25 +40,12 @@
 
 
 # Build the Hardware
-## Soldering electrical components:
-1. Solder stackable headers onto Arduino Pro and datalogging shield, and male headers onto motor shield with pins facing the bottom.
-![Arduino boards and shields](https://github.com/KravitzLab/FED/blob/74209705721b5837d1917d78afe7f344b76ff445/doc/photos/Arduino%20pro%20and%20shields.jpg)
-1. Solder headers on to Arduino Pro, datalogging shield, and motor shield.
-1. Connect 5V to motor shield voltage terminal block. (As the boost circuit delivers clean 5V, we put it in the 5V pin. However, the motor shield either wants external power or VIN so does not use the 5V power. You can do the connection with wire jumper.)
-1. Attach motor to the M3 and M4 terminal block. The wiring should be orange, pink, red, blue, yellow (it can start at either side of the terminal, red must be in the center).
-![Motor Shield Connections](https://github.com/eleciawhite/fed/blob/master/doc/photos/motorShieldConnections.JPG)
-1. Put together photo interrupter.
-![IR Photo Interrupter ](https://github.com/eleciawhite/fed/blob/master/doc/photos/irPhotoInterrupter.JPG)
-1. Connect all three shields together. The order does not matter. 
-1. Attach the photo interrupter to power (3V or 5V pin) and ground. Attach the signal to D2 on the board stack.
-1. Attach the display to power (3V or 5V pin) and ground. Attach the signal to D9 on the board stack
 
 ![Wiring Connections](https://github.com/eleciawhite/fed/blob/master/doc/arduino-wiring-connection.jpg)
 
 # Enclosure
 1. 3d print pieces
 ![FED exploded view](https://github.com/KravitzLab/fed/blob/master/doc/FED_explodedview.PNG)
-1. FIXME: Description of how they go together
 
 # Build the Software
 1. Install Arduino IDE 1.6.4 or later: https://www.arduino.cc/en/Main/Software
