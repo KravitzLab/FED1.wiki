@@ -45,7 +45,7 @@
 
 # Enclosure
 1. 3d print pieces
-![FED exploded view](https://github.com/KravitzLab/fed/blob/master/doc/FED_explodedview.PNG)
+![FED assembly view](https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20Assembly.PNG)
 
 # Build the Software
 1. Install Arduino IDE 1.6.4 or later: https://www.arduino.cc/en/Main/Software
