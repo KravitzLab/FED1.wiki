@@ -38,16 +38,16 @@
 * Nylon 100 degree flat head slotted machine screw, 4-40 thread, 1" length: http://www.mcmaster.com/#90241a253/=14ao2m3
 * Nylon hex nut, 4-40 thread size: http://www.mcmaster.com/#94812a200/=14ao32r
 
-
-# Build the Hardware
-
-![Wiring Connections](https://github.com/eleciawhite/fed/blob/master/doc/arduino-wiring-connection.jpg)
-
 # Enclosure
 1. 3d print pieces
 ![FED assembly view](https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20Assembly.PNG)
 
-# Build the Software
+# Assemble the Hardware [FIXME]
+Latest protocol (updated 09-24-16): https://github.com/KravitzLab/FED/blob/master/FED%20Protocol.docx
+
+![Wiring Connections](https://github.com/eleciawhite/fed/blob/master/doc/arduino-wiring-connection.jpg)
+
+# Install the Software
 1. Install Arduino IDE 1.6.4 or later: https://www.arduino.cc/en/Main/Software
   + Attach the Arduino Pro to the computer via the FTDI cable. 
   + Set the serial port in Arduino IDE (Tools -> Port)
@@ -60,9 +60,9 @@
 1. Upload the code to the Arduino Pro with the FTDI cable. Note: make sure this is not plugged into the battery. If you need to modify code while running the system (or you want to see the serial debug output for trouble shooting, remove the red wire from the FTDI cable and power the system with the battery (or other power supply).
 
 # Test
-If the photo interrupter is not blocked, the system will move the motor until it is blocked (ideally with a pellet of food). The system logs the time and number of pellets dispensed to the SD card. Note that the file name is at the top of the Arduino sketch (.ino file).
+If the photo interrupter is not blocked, the pellet dispenser will move the motor to dispense a pellet. When a pellet dispenses and blocks the photo interrupter, the system will go to sleep to preserve battery, waking up when another pellet is taken. The time and number of pellets dispensed are logged on the SD card. The filename of the log can be changed at the top of the Arduino sketch (.ino file).
  
-If the photo interrupter is blocked, the system will go to sleep to preserve battery, waking up with the pellet no longer blocks the beam.
+
 
 
 
