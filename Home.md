@@ -8,7 +8,7 @@ The system uses a photo interrupter to detect if a pellet is available, dispensi
 
 [[Power Considerations]]
 
-### Assembly
+### Assembled FED
 ![software block diagram](https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20front2.jpg)
 
 ### Hardware architecture block diagram
