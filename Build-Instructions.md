@@ -38,7 +38,7 @@
 * Nylon 100 degree flat head slotted machine screw, 4-40 thread, 1" length: http://www.mcmaster.com/#90241a253/=14ao2m3
 * Nylon hex nut, 4-40 thread size: http://www.mcmaster.com/#94812a200/=14ao32r
 
-# Enclosure
+# Enclosure (updated 09-24-16)
 1. 3d print pieces
 ![FED assembly view](https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20Assembly.PNG)
 
