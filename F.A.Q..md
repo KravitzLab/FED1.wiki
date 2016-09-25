@@ -1,4 +1,4 @@
-Page under construction - troubleshooting tips coming soon (:
+Page under construction (:
 
 <b>How long can FED run on a single battery charge?</b>  
 5-7 days with the standard build. >10 if all LEDs are removed from boards.  FED can also fit slightly larger batteries that can extend this time further.
