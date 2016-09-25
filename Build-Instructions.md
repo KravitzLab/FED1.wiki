@@ -3,6 +3,14 @@ Latest assembly protocol (updated 09-24-16): https://github.com/KravitzLab/FED/r
 
 ![Wiring Connections](https://github.com/eleciawhite/fed/blob/master/doc/arduino-wiring-connection.jpg)
 
+[Tutorial on Arduino shields](https://learn.sparkfun.com/tutorials/arduino-shields)  
+[Tutorial on Adafruit motor shield](
+https://learn.adafruit.com/adafruit-motor-shield/power-requirements)  
+[Tutorial on stepper motors](https://learn.adafruit.com/adafruit-arduino-lesson-16-stepper-motors/overview)  
+[Tutorial on powerboost](https://learn.adafruit.com/adafruit-powerboost-1000c-load-share-usb-charge-boost/overview)  
+
+
+
 # Install the Software
 1. Install Arduino IDE 1.6.4 or later: https://www.arduino.cc/en/Main/Software
   + Attach the Arduino Pro to the computer via the FTDI cable. 
