@@ -7,7 +7,7 @@ Page under construction (:
 The electronics for FED are ~$100USD. We have our own 3D printer and estimate that it uses ~$20 in filament to make each FED. Professional 3D printing is higher quality but costs much more - we've been quoted over $400 for printing a FED. We've also looked into printing FED in steel, which can be done.  But it costs >$1000... 
 
 <b>Is FED patentable?</b><br>
-We get asked this a lot, and the short answer is "No, FED is not patentable." The longer answer is, "No, and even if it were we prefer open source. We're excited to see what modifications other people come up with, and patenting FED would directly impede that."
+We get asked this a lot, and the short answer is "No, FED is not patentable." But even if it were, there are many reasons that we prefer keeping FED open source.
 
 <b>Can I modify FED to do _________?</b> <br>
 YES YES YES! We encourage users to fork our github and make modifications and improvements to FED. Modifications that we're heard people are doing include FED with multiple pellet dispensers, limiting the time of day that mice can get pellets, and incorporating WIFI for data transfer. We'd love to hear about other modifications, so please drop us a line if you come up with something cool.  We may host a site for FED variants in the future as well.
