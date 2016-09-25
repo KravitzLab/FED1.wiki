@@ -1,0 +1,9 @@
+FED Wiki Pages:
++ [Home](https://github.com/KravitzLab/FED/wiki)
++ [What to buy](https://github.com/KravitzLab/FED/wiki/FED-Bill-of-Materials)
++ [What to 3D print](https://github.com/KravitzLab/FED/wiki/3D-Printed-Components)
++ [How to build FED](https://github.com/KravitzLab/FED/wiki/Build-Instructions)
++ [How to analyze data](https://github.com/KravitzLab/FED/wiki/Analysis)
++ [FAQ](https://github.com/KravitzLab/FED/wiki/F.A.Q.)
++ [Power considerations](https://github.com/KravitzLab/FED/wiki/Power-Considerations)
+ 
