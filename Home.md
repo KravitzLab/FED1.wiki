@@ -6,9 +6,9 @@ FED is an open source system to measure food intake in rodents. FED is low power
 [[Power Considerations]]
 
 ### Assembled FED
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20front2.jpg" height=250">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20front3.jpg" height="250">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20back2.jpg" height="250">
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20front2.jpg" height=150">
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20front3.jpg" height="150">
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20back2.jpg" height="150">
 
 ### Hardware architecture block diagram
 ![software block diagram](https://github.com/KravitzLab/FED/blob/master/doc/arduino-wiring-connection.jpg)
