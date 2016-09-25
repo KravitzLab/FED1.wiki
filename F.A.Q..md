@@ -3,7 +3,7 @@ Page under construction (:
 <b>How long can FED run on a single battery charge?</b> <br> 
 5-7 days with the standard build. >10 if all LEDs are removed from boards.  FED can also fit slightly larger batteries that can extend this time further.
 
-<b>How much does FED cost to make?</b><br>  
+<b>How much does FED cost to make?</b><br>
 The electronics for FED are ~$100USD. We have our own 3D printer and estimate that it uses ~$20 in filament to make each FED. Professional 3D printing is higher quality but costs much more - we've been quoted over $400 for printing a FED. We've also looked into printing FED in steel, which can be done.  But it costs >$1000... 
 
 <b>Is FED patentable?</b><br>
