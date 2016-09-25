@@ -6,7 +6,8 @@ The photo interrupter uses a 4.7k ohm resistor to limit current. This may have t
 
 A 4400 mAh battery is used. The average sleep current from the system is about 30mA. The system is on for less than 2 seconds per food pellet, at approximately 150mA. If 100 food pellets are dispensed daily, the system spends 0.5% on and 95.5% sleeping. Under otherwise ideal conditions this would lead to (4400 / (30 * .995) + (150 * .005)) = ~150 hours = ~6 days.
 
-Additional things you can do to extend battery life further (EXPERIMENTAL! PROCEED AT YOUR OWN RISK!).
+Additional things you can do to extend battery life further: 
+(EXPERIMENTAL! PROCEED AT YOUR OWN RISK!)
 - Remove the power LEDs on the Boost, Arduino Pro and the data logging shield (remove the resistor or cut its trace)
 - Modify the data logging shield to remove power to the SD card when it is not in use (lift pin 3 of U3, connect it to the UNO processor, setting it high when the SD is needed, low when it is not).
 
