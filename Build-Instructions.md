@@ -51,14 +51,14 @@ Note: if a BNC output is not desired, print a plug to cover the side hole.
 <b> Infrared Photo Interrupter</b><br>
 
  1. Solder photointerrupter, a 4.7K resistor, and three long wires to the back of the breakout board (power, ground, and signal).  
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/Photointerrupter.jpg">>
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Photointerrupter.jpg" height="200">
+<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/Photointerrupter.jpg">
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Photointerrupter.jpg" height="150">
 </a>
 <a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/Photointerrupter%20resistor.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Photointerrupter%20resistor.jpg" height="200">
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Photointerrupter%20resistor.jpg" height="150">
 </a>
 <a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/Photointerrupter%20wired.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Photointerrupter%20wired.jpg" height="200">  
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Photointerrupter%20wired.jpg" height="150">  
 </a>
 <b> Boost board</b><br>
 
