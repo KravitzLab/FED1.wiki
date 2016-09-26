@@ -29,4 +29,9 @@ Note: Excel spreadsheet listing all parts is also available: https://github.com/
 * Nylon 100 degree flat head slotted machine screw, 4-40 thread, 1" length: http://www.mcmaster.com/#90241a253/=14ao2m3
 * Nylon hex nut, 4-40 thread size: http://www.mcmaster.com/#94812a200/=14ao32r
 
-# Recommended
+## Required tools
+* Soldering iron + solder
+* Heat gun (for heat shrink, and also making small adjustments to 3D prints)
+* Screwdrivers
+* Wire strippers
+* Small metal file (useful for touching up 3D prints)
