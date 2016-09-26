@@ -6,7 +6,7 @@
   + Set the processor (Atmega328, 5V, 16MHz)
 1. Clone the source code from github: https://github.com/KravitzLab/FED/tree/master/fed-arduino
 1. Put the folders in the library directory in your IDE's library directory. If you are unfamiliar, see Adafruit's [tutorial on installing libraries](https://learn.adafruit.com/adafruit-all-about-arduino-libraries-install-use/arduino-libraries).
-1. Open the sketch (FEDMotorShield.ino) in the Arduino IDE.
+1. Open the sketch (FED_SD.ino) in the Arduino IDE.
 1. Build the code.
 1. Upload the code to the Arduino Pro with the FTDI cable. Note: make sure this is not plugged into the battery. If you need to modify code while running the system (or you want to see the serial debug output for trouble shooting, remove the red wire from the FTDI cable and power the system with the battery (or other power supply).
 
