@@ -63,7 +63,7 @@ Note: if a BNC output is not desired, print a plug to cover the side hole.
 1. Connect outputs from the 5-pin cable connector on the stepper motor to the terminal block connectors on the motor shield: red to ground, orange and pink to one motor port (e.g., M3), and blue and yellow to the other port (e.g., M4). For more details, check out these tutorials on the [motor shield](https://learn.adafruit.com/adafruit-motor-shield/power-requirements) and [stepper motor](https://learn.adafruit.com/adafruit-arduino-lesson-16-stepper-motors/overview).  
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20assembly1.jpg" height="100">  
 Note: the second argument in the line of code below corresponds to which motor port is used (1=M1,M2 or 2=M3,M4).  
-`Adafruit_StepperMotor *gPtrToStepper = gMotorShield.getStepper(MOTOR_STEPS_PER_REVOLUTION,2);`   
+`Adafruit_StepperMotor*gPtrToStepper=gMotorShield.getStepper(MOTOR_STEPS_PER_REVOLUTION,2);`   
 
 <b> External power button and BNC output cable</b><br>
 
