@@ -8,3 +8,6 @@ In quantitative tests, we detected errors with dispensing about 5% of the time, 
  - Two pellets dispense from hopper
  - Pellet jumps out of pellet well, causing a second pellet to be dispensed
 
+## 2. Improve the build
+We have tried to simplify the build to make it easy for others to replicate. However, we think this can improve further. If you have suggestions from your experience with FED, or if you identify errors in our documentation, please <a href="mailto:lex.kravitz@nih.gov">let us know </a> so we can fix them!
+
