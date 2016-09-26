@@ -8,9 +8,3 @@ In quantitative tests, we detected errors with dispensing about 5% of the time, 
  - Two pellets dispense from hopper
  - Pellet jumps out of pellet well, causing a second pellet to be dispensed
 
-## 2. Miniaturizing FED
-FED fits in many styles of colony caging, but we have still heard that it could be smaller.  This will likely require:
- - Redesign of main housing to reduce size
-
-
-
