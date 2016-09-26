@@ -22,9 +22,9 @@ Note: if a console error appears (left), make sure an active Python console is r
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_gui.PNG" height="250">
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/meals_gui.PNG" height="250">  
 1. Entering in desired parameters and hitting OK should result in the option to navigate to the directory where the CSV files are located  
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_directory.PNG" height="250">
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_directory.PNG" width="600">
 1. Hitting Select Folder will run the analyses on all CSV files located within that file path and generate the figure  
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_sampleoutput.PNG" height="450"><br>
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/meals_sampleoutput.PNG" height="450"><br>
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_sampleoutput.PNG" width="600"><br>
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/meals_sampleoutput.PNG" width="600"><br>
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/meal_bars_sampleoutput.PNG" height="450">
 
