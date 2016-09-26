@@ -4,7 +4,7 @@ Unfortunately, FED is not perfect.  In quantitative tests, we detected errors wi
 
 Your help is appreciated! If you have an idea for how to address one (or better yet a fix!) please <a href="mailto:lex.kravitz@nih.gov">reach out to us</a>!
 
-# Active areas of improvement
+## Active areas of improvement
 ## 1. Pellet dispensing
 In quantitative testing we've found pellet dispensing to be ~95% accurate. Two sources of errors are:
  - Two pellets dispense from hopper
