@@ -16,4 +16,6 @@ We understand that there are numerous printers available, all with varying resol
   + Front Cover: https://tinkercad.com/things/1R9PFkXCdUP  
 ** All design files are also available to download together here: http://www.thingiverse.com/thing:1787971
 
-# 3D Printing Tips
+# 3D Printing Tips  
+<b>Some of my parts don't fit together. What can I do?</b>  
+For materials printed in PLA, we found that applying heat with a heat gun softened up the plastic. This allowed us to temporarily mold and secure pieces in place (e.g., photointerrupter arms into the food well).
