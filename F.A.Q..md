@@ -9,9 +9,13 @@ The electronics for FED cost ~$150USD. We have our own 3D printer and estimate t
 <b>Is FED patentable?</b><br>
 We get asked this a lot, and the short answer is "no, FED is not patentable." But even if it were, there are several reasons that we prefer keeping FED open source.
 
-<b>Can I modify FED to do _________?</b> <br>
-YES YES YES! We encourage users to fork our github and make modifications and improvements to FED. Modifications that we've heard people are doing include FED with multiple pellet dispensers, limiting the time of day that mice can get pellets, and incorporating WIFI for data transfer. We'd love to hear about other modifications, so please drop us a line if you come up with something cool. 
-
 <b>Can FED be mounted outside of a cage?</b> <br>
 Sure! While we designed FED to be small enough to be placed within typical colony caging, mounting it outside of a cage is an option. This will likely require you to mangle the colony cage, but it allows for more space inside the cage, while also protecting FED.
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20External.png" height="200">
+
+<b>Can FED be used for operant training?</b> <br>
+FED can definitely be used for operant training - it was designed from the start to have room for nosepokes on the side of the food well. We are currently testing operant FED devices, and will post code and build instructions shortly.
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20operant.png" height="200">
+
+<b>Can I modify FED to do _________?</b> <br>
+YES YES YES! We encourage users to fork our github and make modifications and improvements to FED. Modifications that we've heard people are doing include FED with multiple pellet dispensers, limiting the time of day that mice can get pellets, and incorporating WIFI for data transfer. We'd love to hear about other modifications, so please drop us a line if you come up with something cool. 
