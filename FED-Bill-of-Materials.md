@@ -1,6 +1,6 @@
                  Page under construction (:
 # Required
-## Parts (order one per feeder):
+## Electronics (order one per feeder):
 Note: Excel spreadsheet listing all parts is also available: https://github.com/KravitzLab/FED/raw/master/doc/FED%20Github%20BoM.xlsx
 * Sparkfun 
   + Arduino Pro: https://www.sparkfun.com/products/10915 
@@ -9,6 +9,7 @@ Note: Excel spreadsheet listing all parts is also available: https://github.com/
   + Header pins for the datalogging shield: https://www.sparkfun.com/products/11417
   + Photo Interrupter (GP1A57HRJ00F): https://www.sparkfun.com/products/9299
   + Photo Interrupter breakout board: https://www.sparkfun.com/products/9322
+  + FTDI cable for programming the boards: https://www.sparkfun.com/products/9718 
 * Adafruit
   + Datalogging shield with on-board RTC:  https://www.adafruit.com/products/1141 
   + SD card: https://www.adafruit.com/products/102
@@ -19,8 +20,7 @@ Note: Excel spreadsheet listing all parts is also available: https://github.com/
   + 4400 mAh LiPo: https://www.adafruit.com/products/354  
 **Note an alternative supplier for shipments outside of the US: http://www.all-battery.com/Li-Ion186503.7V4400mAhBattery-31000.aspx)
 
-## Tools:
-* FTDI cable for programming the boards: https://www.sparkfun.com/products/9718 
+## Hardware and wires:
 * Jumper wires: https://www.sparkfun.com/products/12796
 * Header pins: https://www.sparkfun.com/products/116
 * 4.7k ohm resistors: http://www.amazon.com/E-Projects-4-7k-Resistors-Watt-Pieces/dp/B00BWYS6ZY
