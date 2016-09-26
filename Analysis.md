@@ -12,7 +12,7 @@ Since feeding behavior typically occurs in bouts, a huge advantage of FED is the
 Note: if a console error appears (left), make sure an active Python console is running (right)  
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_consoleerror.PNG" height="150">
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_activeconsole.PNG" height="150">  
-1. A GUI should pop up asking for 3 user input parameters:  
+1. A GUI should pop up asking for user input parameters:  
     + <b>Time bin in seconds</b>: bin window for analysis
     + <b>Lights out hour</b>: start of dark cycle
     + <b>Lights on hour</b>: start of light cycle  
