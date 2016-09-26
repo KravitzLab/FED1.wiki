@@ -1,8 +1,12 @@
 Page under construction (:
 
-Although FED has come a long way since its conception, and has proven to be an accurate means of measuring feeding behavior, no system is perfect. While we cannot guarantee the absence of error during FED operation, we have designed the hardware and implemented software logic to combat against error-prone events. For example, the motor will rotate 15° backwards first, then forward 45° to dispense pellets. This allows any potential jammed pellets to be dislodged before the system attempts to rotate forward. After each attempt to dispense a pellet, the system will check the well and re-dispense if nothing is detected.  
+Unfortunately, FED is not perfect.  In quantitative tests, we detected errors with dispensing about 5% of the time, most often resulting in 2 pellets being dispensed. Below are issues that we are working to improve.  
 
-The beauty of the open-source community is that others may improve on our design for FED and provide modifications and improvements. We welcome any and all suggestions on how FED can be improved! If you have an idea in mind, please <a href="mailto:lex.kravitz@nih.gov">reach out to us</a>!
+Your help is appreciated! If you have an idea for how to address one (or better yet a fix!) please <a href="mailto:lex.kravitz@nih.gov">reach out to us</a>!
 
-# Areas of improvement
-## Food funnel
+# Active areas of improvement
+## Pellet dispensing
+In quantitative testing we've found pellet dispensing to be ~95% accurate. Two sources of errors are:
+ - Two pellets dispense from hopper
+ - Pellet jumps out of pellet well, causing a second pellet to be dispensed
+
