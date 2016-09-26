@@ -26,5 +26,5 @@ Note: if a console error appears (left), make sure an active Python console is r
 1. Hitting Select Folder will run the analyses on all CSV files located within that file path and generate the figure  
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_sampleoutput.PNG" width="600"><br>
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/meals_sampleoutput.PNG" width="600"><br>
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/meal_bars_sampleoutput.PNG" height="450">
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/meal_bars_sampleoutput.PNG" width="600">
 
