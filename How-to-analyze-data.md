@@ -10,8 +10,8 @@ Since feeding behavior typically occurs in bouts, a huge advantage of FED is the
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_screenshot.PNG" height="450">
 1. Run the script by pressing the green "Run file" button at the top (or hit F5)  
 Note: if a console error appears (left), make sure an active Python console is running (right)  
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_consoleerror.PNG" height="250">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_activeconsole.PNG" height="250">  
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_consoleerror.PNG" height="200">
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_activeconsole.PNG" height="200">  
 1. A GUI should pop up asking for user input parameters:  
     + <b>Time bin in seconds</b>: bin window for analysis
     + <b>Lights out hour</b>: start of dark cycle
@@ -24,7 +24,7 @@ Note: if a console error appears (left), make sure an active Python console is r
 1. Entering in desired parameters and hitting OK should result in the option to navigate to the directory where the CSV files are located  
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_directory.PNG" height="250">
 1. Hitting Select Folder will run the analyses on all CSV files located within that file path and generate the figure  
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_sampleoutput.PNG" height="250">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/meals_sampleoutput.PNG" height="250">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/meal_bars_sampleoutput.PNG" height="250">
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_sampleoutput.PNG" height="450"><br>
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/meals_sampleoutput.PNG" height="450"><br>
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/meal_bars_sampleoutput.PNG" height="450">
 
