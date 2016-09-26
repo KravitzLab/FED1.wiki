@@ -24,4 +24,4 @@ FED can be used for operant training! It was designed from the start to have roo
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20operant.png" height="200">
 
 <b>Can I modify FED to do _________?</b> <br>
-YES YES YES! We encourage users to fork our github and make modifications and improvements to FED. Modifications that we've heard people are doing include FED with multiple pellet dispensers, limiting the time of day that mice can get pellets, and incorporating WIFI for data transfer. We'd love to hear about other modifications, so please drop us a line if you come up with something cool. 
+YES YES YES! We encourage users to fork our github and make modifications and improvements to FED. Modifications that we've heard people are doing include FED with multiple pellet dispensers, limiting the time of day that mice can get pellets, and incorporating WIFI for data transfer. We'd love to hear about other modifications, so please <a href="mailto:lex.kravitz@nih.gov">drop us a line</a> if you come up with something cool. 
