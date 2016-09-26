@@ -5,13 +5,13 @@ Since feeding behavior typically occurs in bouts, a huge advantage of FED is the
 ## Running Python in Anaconda
 1. [Download](https://www.continuum.io/downloads) the Anaconda platform to run the Python (version 3.5) scripts.
 1. Once installed, launch Spyder to open the interactive Python development environment.  
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Spyderlogo.PNG" height="100">
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Spyderlogo.PNG" height="200">
 1. Open one of the provided Python scripts  
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_screenshot.PNG" height="250">
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_screenshot.PNG" height="450">
 1. Run the script by pressing the green "Run file" button at the top (or hit F5)  
 Note: if a console error appears (left), make sure an active Python console is running (right)  
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_consoleerror.PNG" height="150">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_activeconsole.PNG" height="150">  
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_consoleerror.PNG" height="250">
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_activeconsole.PNG" height="250">  
 1. A GUI should pop up asking for user input parameters:  
     + <b>Time bin in seconds</b>: bin window for analysis
     + <b>Lights out hour</b>: start of dark cycle
@@ -19,12 +19,12 @@ Note: if a console error appears (left), make sure an active Python console is r
     + <b>Time between meals in sec</b>: max allotted time within meal
     + <b>Meal in grams</b>: min meal size   
     + <b>Pellet in grams</b>: size of each pellet  
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_gui.PNG" height="150">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/meals_gui.PNG" height="150">  
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_gui.PNG" height="250">
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/meals_gui.PNG" height="250">  
 1. Entering in desired parameters and hitting OK should result in the option to navigate to the directory where the CSV files are located  
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_directory.PNG" height="150">
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_directory.PNG" height="250">
 1. Hitting Select Folder will run the analyses on all CSV files located within that file path and generate the figure  
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_sampleoutput.PNG" height="150">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/meals_sampleoutput.PNG" height="150">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/meal_bars_sampleoutput.PNG" height="150">
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/plotmice_sampleoutput.PNG" height="250">
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/meals_sampleoutput.PNG" height="250">
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/meal_bars_sampleoutput.PNG" height="250">
 
