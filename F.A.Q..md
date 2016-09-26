@@ -10,4 +10,4 @@ The electronics for FED are ~$100USD. We have our own 3D printer and estimate th
 We get asked this a lot, and the short answer is "no, FED is not patentable." But even if it were, there are several reasons that we prefer keeping FED open source.
 
 <b>Can I modify FED to do _________?</b> <br>
-YES YES YES! We encourage users to fork our github and make modifications and improvements to FED. Modifications that we're heard people are doing include FED with multiple pellet dispensers, limiting the time of day that mice can get pellets, and incorporating WIFI for data transfer. We'd love to hear about other modifications, so please drop us a line if you come up with something cool. 
+YES YES YES! We encourage users to fork our github and make modifications and improvements to FED. Modifications that we've heard people are doing include FED with multiple pellet dispensers, limiting the time of day that mice can get pellets, and incorporating WIFI for data transfer. We'd love to hear about other modifications, so please drop us a line if you come up with something cool. 
