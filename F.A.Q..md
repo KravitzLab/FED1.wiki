@@ -9,12 +9,18 @@ The electronics for FED cost ~$150USD. We have our own 3D printer and estimate t
 <b>Is FED patentable?</b><br>
 We get asked this a lot, and the short answer is "no, FED is not patentable." But even if it were, there are several reasons that we prefer keeping FED open source.
 
+<b>Do mice chew on FED?</b><br>
+In our experience, no. 
+
+<b>How do I clean FED?</b><br>
+FED is designed to live in the cage with a mouse, and as such it can get dirty. We advise wiping FED down regularly with a 70% ethanol solution or water.  FED can also be disassembled and the 3D printed parts can be soaked in soap and water to clean them. We have experimented with coating FED with epoxy, which helps to protect it.
+
 <b>Can FED be mounted outside of a cage?</b> <br>
-Sure! While we designed FED to be small enough to be placed within typical colony caging, mounting it outside of a cage is an option. This will likely require you to mangle the colony cage, but it allows for more space inside the cage, while also protecting FED.
+Sure! While we designed FED to be small enough to be placed within typical colony caging, mounting it outside of a cage is an option. This will likely require you to mangle the colony cage, but it allows for more space inside the cage, while also protecting FED.<br>
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20External.png" height="200">
 
 <b>Can FED be used for operant training?</b> <br>
-FED can definitely be used for operant training - it was designed from the start to have room for nosepokes on the side of the food well. We are currently testing operant FED devices, and will post code and build instructions shortly.
+FED can definitely be used for operant training - it was designed from the start to have room for nosepokes on the side of the food well. We are currently testing operant FED devices, and will post code and build instructions shortly.<br>
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20operant.png" height="200">
 
 <b>Can I modify FED to do _________?</b> <br>
