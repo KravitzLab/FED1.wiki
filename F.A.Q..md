@@ -4,7 +4,7 @@ Page under construction (:
 5-7 days with the standard build. Additional days can be achieved if all LEDs are removed from boards (see the Power Considerations page). With some finesse/forcing, the FED enclosure can also fit larger batteries to extend battery life further.
 
 <b>How much does FED cost to make?</b><br>
-The electronics for FED are ~$100USD. We have our own 3D printer and estimate that it uses ~$20 in filament to print a FED in our lab. Professional 3D printing produces parts of higher quality but costs much more - we've been quoted between ~$200-400 for printing a FED. We've also looked into printing FED in steel, and learned that it costs >$1000... 
+The electronics for FED cost ~$150USD. We have our own 3D printer and estimate that it uses ~$20 in filament to print a FED in our lab. Professional 3D printing produces parts of higher quality but costs much more - we've been quoted between ~$200-400 for printing a FED. We've also looked into printing FED in steel, and learned that it costs >$1000. 
 
 <b>Is FED patentable?</b><br>
 We get asked this a lot, and the short answer is "no, FED is not patentable." But even if it were, there are several reasons that we prefer keeping FED open source.
