@@ -15,7 +15,7 @@ Latest assembly protocol (updated 09-24-16): https://github.com/KravitzLab/FED/r
 
 ## Electronics
 <a href="https://github.com/KravitzLab/FED/blob/master/hardware/SDFED_redPI.png">
-<img src="https://github.com/KravitzLab/FED/blob/master/hardware/SDFED_redPI.png" width=500>  
+<img src="https://github.com/KravitzLab/FED/blob/master/hardware/SDFED_redPI.png" width=700>  
 </a>
 Note: use heat shrink tubing to protext all soldered joints. Prior to soldering connections, slide a piece of shrink wrap tubing around one of the wires. After soldering the connection, center the tubing on the connection point and use a heat gun to shrink the tubing around the joint. 
 
