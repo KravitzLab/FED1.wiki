@@ -6,7 +6,9 @@ Since feeding behavior typically occurs in bouts, a huge advantage of FED is the
 TBD...
 
 ## Running Python in Anaconda
-1. [Download](https://www.continuum.io/downloads) the Anaconda platform to run the Python (version 3.5) scripts.
+1. [Download](https://www.continuum.io/downloads) the Anaconda platform to run the Python scripts.  
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Anaconda_download.PNG" height="200">  
+Note: the provided Python scripts have been optimized for Python 3.5. Other versions may work, but will likely need some tweaking.  
 1. Once installed, launch Spyder to open the interactive Python development environment.  
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Spyderlogo.PNG" height="200">
 1. Open one of the provided Python scripts  
