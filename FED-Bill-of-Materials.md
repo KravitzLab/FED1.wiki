@@ -16,7 +16,8 @@ Note: Excel spreadsheet listing all parts is also available: https://github.com/
   + External power button: https://www.adafruit.com/products/482
   + Motor shield *v2*: https://www.adafruit.com/product/1438
   + LiPo boost circuit and recharger: https://www.adafruit.com/products/2465
-  + 4400 mAh LiPo: https://www.adafruit.com/products/354 (note: an alternative supplier for shipments outside of the US: http://www.all-battery.com/Li-Ion186503.7V4400mAhBattery-31000.aspx)
+  + 4400 mAh LiPo: https://www.adafruit.com/products/354  
+**Note an alternative supplier for shipments outside of the US: http://www.all-battery.com/Li-Ion186503.7V4400mAhBattery-31000.aspx)
 
 ## Tools:
 * FTDI cable for programming the boards: https://www.sparkfun.com/products/9718 
