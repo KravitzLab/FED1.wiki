@@ -36,7 +36,9 @@ Note: a latching metal pushbutton has five connections: power, ground, normally 
 Note: if a BNC output is not desired, print a plug to cover the side hole.  
 
 1. Solder a 7cm wire to the signal connection of the BNC female chassis mount connector and heat shrink connection. Solder another 7cm wire to the other ground ring.  
+<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/BNC.jpg">
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/BNC.jpg" height="100"> 
+</a>
 
 <b> Infrared Photo Interrupter</b><br>
 
