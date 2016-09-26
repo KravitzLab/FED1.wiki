@@ -9,5 +9,6 @@ FED Wiki Pages:
     + [Validation](https://github.com/KravitzLab/FED/wiki/Build-Instructions#validation)
 + [How to analyze data](https://github.com/KravitzLab/FED/wiki/How-to-analyze-data)
 + [FAQ](https://github.com/KravitzLab/FED/wiki/F.A.Q.)
++ [Troubleshooting](https://github.com/KravitzLab/FED/wiki/Troubleshooting)
 + [Power considerations](https://github.com/KravitzLab/FED/wiki/Power-Considerations)
  
