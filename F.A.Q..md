@@ -10,10 +10,10 @@ The electronics for FED cost ~$150USD. We have our own 3D printer and estimate t
 5-7 days with the standard build. Additional days can be achieved if all LEDs are removed from boards (see the Power Considerations page). With some finesse/forcing, the FED enclosure can also fit larger batteries to extend battery life.
 
 <b>Do mice chew on FED?</b><br>
-In our experience, no. 
+In our experience, no. The one exception is the food well, where we have occasionally seen damage after weeks of use. If this happens we recommend simply re-printing this part.
 
 <b>How do I clean FED?</b><br>
-FED is designed to live in the cage with a mouse, and as such it can get dirty. We advise wiping FED down regularly with a 70% ethanol solution or water.  FED can also be disassembled and the 3D printed parts can be soaked in soap and water to clean them. We have experimented with coating FED with a clear-coat of epoxy, which helps to protect it.
+FED is designed to live in the cage with a mouse, and as such it will get dirty. We advise wiping FED down regularly with a 70% ethanol solution or water.  FED can also be disassembled and the 3D printed parts can be soaked in soap and water to clean them. We have experimented with coating FED with a clear-coat of epoxy, which helps to protect it.
 
 <b>Can FED be mounted outside of a cage?</b> <br>
 Sure! While we designed FED to be small enough to be placed within typical colony caging, mounting it outside of a cage is an option. This will require you to mangle the colony cage, but it allows for more space inside the cage for the mouse, while also protecting FED.<br>
