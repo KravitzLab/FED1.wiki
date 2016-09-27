@@ -20,7 +20,7 @@ Sure! While we designed FED to be small enough to be placed within typical colon
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20External.png" height="300">
 
 <b>Can FED be used for operant training?</b> <br>
-FED can be used for operant training! It was designed from the start to have room for nosepokes on the side of the food well. We are currently testing operant FED devices, and will post code and build instructions shortly.<br>
+FED can be used for operant training! It was designed from the start to have room for a nosepoke on each side of the food well. We are currently testing an operant FED variant, and we will post code and build instructions shortly.<br>
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20operant.png" height="300">
 
 <b>Can I modify FED to do _________?</b> <br>
