@@ -1,14 +1,16 @@
 # Install the Software
 1. Install Arduino IDE 1.6.4 or later: https://www.arduino.cc/en/Main/Software
-  + Attach the Arduino Pro to the computer via the FTDI cable. 
-  + Set the serial port in Arduino IDE (Tools -> Port)
-  + Set the board in the Arduino IDE (Arduino Pro)
-  + Set the processor (Atmega328, 5V, 16MHz)
+  + Attach the Arduino Pro to the computer via the FTDI cable  
+  + Set the serial port in Arduino IDE (Tools > Port > COM#)  
+*Note: COM# will vary depending on which port is currently in use*
+  + Set the board in the Arduino IDE (Tools > Board > Arduino Proard)
+  + Set the processor (Tools > Processor > ATmega328 (5V, 16MHz))
 1. Clone the source code from github: https://github.com/KravitzLab/FED/tree/master/fed-arduino
 1. Put the folders in the library directory in your IDE's library directory. If you are unfamiliar, see Adafruit's [tutorial on installing libraries](https://learn.adafruit.com/adafruit-all-about-arduino-libraries-install-use/arduino-libraries).
 1. Open the sketch (FED_SD.ino) in the Arduino IDE.
 1. Build the code.
-1. Upload the code to the Arduino Pro with the FTDI cable. Note: make sure this is not plugged into the battery. If you need to modify code while running the system (or you want to see the serial debug output for trouble shooting, remove the red wire from the FTDI cable and power the system with the battery (or other power supply).
+1. Upload the code to the Arduino Pro with the FTDI cable.  
+*Note: make sure this is not plugged into the battery. If you need to modify code while running the system (or you want to see the serial debug output for trouble shooting, remove the red wire from the FTDI cable and power the system with the battery (or other power supply).*
 
 # Assemble the Hardware
 Latest assembly protocol (updated 09-24-16): https://github.com/KravitzLab/FED/raw/master/doc/FED%20Protocol%20092416.docx
@@ -17,7 +19,7 @@ Latest assembly protocol (updated 09-24-16): https://github.com/KravitzLab/FED/r
 <a href="https://github.com/KravitzLab/FED/blob/master/hardware/SDFED_redPI.png">
 <img src="https://github.com/KravitzLab/FED/blob/master/hardware/SDFED_redPI.png" width=700>  
 </a>
-Note: use heat shrink tubing to protext all soldered joints. Prior to soldering connections, slide a piece of shrink wrap tubing around one of the wires. After soldering the connection, center the tubing on the connection point and use a heat gun to shrink the tubing around the joint. 
+*Note: use heat shrink tubing to protext all soldered joints. Prior to soldering connections, slide a piece of shrink wrap tubing around one of the wires. After soldering the connection, center the tubing on the connection point and use a heat gun to shrink the tubing around the joint.*  
 
 <b> Arduino microcontroller and stackable shields</b><br>
 
@@ -32,7 +34,7 @@ Note: use heat shrink tubing to protext all soldered joints. Prior to soldering 
 </a>
 
 <b> External power button</b><br>
-Note: a latching metal pushbutton has five connections: power, ground, normally closed (NC1), normally open (NO1), and common (C1).  
+*Note: a latching metal pushbutton has five connections: power, ground, normally closed (NC1), normally open (NO1), and common (C1).*  
 
 1. Solder male half of the 2-pin connector to common (C1, red) and ground (black), and solder a 10cm wire to the (+) pin (this will provide power to the Arduino once the switch is depressed). Heat shrink all connections.  
 1. Add a short jumper wire between the (+) terminal and NO1 (this will illuminate the LED in the switch when FED is powered). Heat shrink all connections.   
@@ -41,7 +43,7 @@ Note: a latching metal pushbutton has five connections: power, ground, normally 
 </a>
 
 <b> BNC output cable (optional)</b><br>
-Note: if a BNC output is not desired, print a plug to cover the side hole.  
+*Note: if a BNC output is not desired, print a plug to cover the side hole.*  
 
 1. Solder a 7cm wire to the signal connection of the BNC female chassis mount connector and heat shrink connection. Solder another 7cm wire to the other ground ring.  
 <a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/BNC.jpg">
@@ -60,13 +62,16 @@ Note: if a BNC output is not desired, print a plug to cover the side hole.
 <a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/Photointerrupter%20wired.jpg">
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Photointerrupter%20wired.jpg" height="150">  
 </a>
+
 <b> Boost board</b><br>
 
 1. Solder the female half of the 2-pin connector to the 5V and ground pins on the boost board. More details on it [here](https://learn.adafruit.com/adafruit-powerboost-1000c-load-share-usb-charge-boost/overview)  
 <a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/Powerboost1.jpg">
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Powerboost1.jpg" height="200">   
 </a>
+
 ## Enclosure
+
 <b> Stepper motor and motor shield</b><br>
 
 1. Secure a 5V stepper motor onto the 3D printed motor mount with two self-drilling screws.  
@@ -86,7 +91,7 @@ Note: if a BNC output is not desired, print a plug to cover the side hole.
 <a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20assembly1.jpg">
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20assembly1.jpg" height="200">  
 </a>
-Note: the second argument in the line of code below corresponds to which motor port is used (1=M1,M2 or 2=M3,M4).  
+*Note: the second argument in the line of code below corresponds to which motor port is used (1=M1,M2 or 2=M3,M4).*  
 `Adafruit_StepperMotor*gPtrToStepper=gMotorShield.getStepper(MOTOR_STEPS_PER_REVOLUTION,2);`   
 
 <b> External power button and BNC output cable</b><br>
@@ -101,6 +106,7 @@ Note: the second argument in the line of code below corresponds to which motor p
 <a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20assembly5.jpg">
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20assembly5.jpg" height="200">  
 </a>
+
 <b> Infrared Photo Interrupter</b><br>
 
 1. Insert photointerrupter arms through the back of the food well. String the three wires through the front to the inside of the FED base. Secure the food well with two nylon machine screws and hex nuts.  
@@ -114,6 +120,7 @@ Note: the second argument in the line of code below corresponds to which motor p
 <a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20funnel.jpg">
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20funnel.jpg" height="200">  
 </a>
+
 <b> Battery</b><br>
 
 1. Connect a 3.7V battery pack to the DC/DC boost converter module via the JST 2-pin connection.  
@@ -121,6 +128,7 @@ Note: the second argument in the line of code below corresponds to which motor p
 <a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20battery%20booster.jpg">
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20battery%20booster.jpg" height="200">  
 </a>
+
 Lastly, stack motor shield on top of the data logger and place all components inside the FED base. Slide the back cover closed to contain all electronics. Fill food silo with pellets and cap.  
 <a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20back.jpg">
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20back.jpg" height="200">
@@ -128,8 +136,9 @@ Lastly, stack motor shield on top of the data logger and place all components in
 <a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20back2.jpg">
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20back2.jpg" height="200">  
 </a>
+
 # Validation  
-Note: prior to powering on a FED system, ensure an SD card is inserted on the SD shield otherwise FED will not dispense pellets. Additionally, ensure power jumper on the motor shield (just above the power block) is in place.  
+*Note: prior to powering on a FED system, ensure an SD card is inserted on the SD shield otherwise FED will not dispense pellets. Additionally, ensure power jumper on the motor shield (just above the power block) is in place.*  
 
 1. Power on FED with the power pushbutton and test device functionality by:
     + Manually removing a few pellets from food well and confirm replacement pellets are dispsensed
