@@ -4,7 +4,7 @@
 
 # Enclosure
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20Exploded.PNG" width="300">  
-We understand that there are numerous printers available, all with varying resolutions and specifications. Although we cannot promise orignial designs will work for everyone, we designed all of FED's parts to accommodate as many users as possible. All parts slide or twist together to reduce the precision needed for successful interlocking. Check out our "3D Printing Tips" section below to see what worked for us on our desktop printer!
+We understand that there are numerous printers available, all with varying resolutions and specifications. Although we cannot promise original designs will work for everyone, FED's 3D printed components were designed to accommodate as many users as possible. All parts slide or twist together to reduce the precision needed for successful interlocking. Check out our "3D Printing Tips" section below to see what worked for us on our desktop printer!
 
 ## Individual components
   * FED housing: https://tinkercad.com/things/7KE1aGJ8mQC
