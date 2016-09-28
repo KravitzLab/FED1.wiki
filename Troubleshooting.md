@@ -7,3 +7,4 @@
 + Is the SD card inserted?  FED will remain unresponsive if an SD card is not inserted.<br>
 + If SD card is inserted, check the connections to the motor shield.  The motor shield has connection blocks for two stepper motors. There is an argument in the code that is set to use the M1/M2 connections.  If the stepper is hooked up to M3/M4 try switching them over.
 + Check that the pellet disk can spin freely - if it is not able to spin freely make sure there are no stray plastic bits from the print that are interfering with its movement. 
++ Make sure the IR beam in the pellet well is clear.  If there is a pellet or pellet debris in the well the motor will not turn.
