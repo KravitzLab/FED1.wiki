@@ -10,4 +10,4 @@
 + Make sure the IR beam in the pellet well is clear.  If there is a pellet or pellet debris in the well the motor will not turn.
 
 # FED sometimes dispenses 2 pellets, or the pellet "jumps" out of the well during dispensing
-+ In our experience this happens ~5% of the time, and we are working to reduce this number. Making sure FED is level in the cage, and the pellet well is positioned well.  
++ In our experience this happens ~5% of the time, and we are working to reduce this number. Making sure FED is level in the cage, and the pellet well is positioned correctly.  
