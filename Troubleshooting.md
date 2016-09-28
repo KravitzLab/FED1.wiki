@@ -4,5 +4,6 @@
 Make sure battery is charged - the blue LED on the Boost board should be illuminated, and the LED in the power switch should illuminate when depressed.  If either/both of these remains un-lit, check connections and make sure battery is charged.  The Boost contains a charging circuit, just plug it in via the microUSB port.<p>
 
 # FED is on but motor is not turning
-Is the SD card inserted?  FED will remain unresponsive if an SD card is not inserted.<br>
-If SD card is inserted, check the conncetions to the motor shield.  The motor shield has connection blocks for two stepper motors. There is an argument in the code that is set to use the M1/M2 connections.  If the stepper is hooked up to M3/M4 try switching them over.
++ Is the SD card inserted?  FED will remain unresponsive if an SD card is not inserted.<br>
++ If SD card is inserted, check the connections to the motor shield.  The motor shield has connection blocks for two stepper motors. There is an argument in the code that is set to use the M1/M2 connections.  If the stepper is hooked up to M3/M4 try switching them over.
++ Check that the pellet disk can spin freely - if it is not able to spin freely make sure there are no stray plastic bits from the print that are interfering with its movement. 
