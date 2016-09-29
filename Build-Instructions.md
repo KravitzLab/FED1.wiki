@@ -1,6 +1,7 @@
 # Install the Software
 1. Install Arduino IDE 1.6.4 or later: https://www.arduino.cc/en/Main/Software
-  + Attach the Arduino Pro to the computer via the FTDI cable  
+  + Stack the data logger shield on top of the Arduino Pro
+  + Attach the Arduino Pro to the computer via the [FTDI](https://learn.adafruit.com/ftdi-friend/overview) cable  
   + Set the serial port in Arduino IDE (Tools > Port > COM#)  
 *Note: COM# will vary depending on which port is currently in use*
   + Set the board in the Arduino IDE (Tools > Board > Arduino Proard)
