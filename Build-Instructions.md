@@ -105,7 +105,7 @@ Latest assembly protocol (updated 09-24-16): https://github.com/KravitzLab/FED/r
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20assembly2.jpg" height="200">
 </a>
 <a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20assembly5.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20assembly5.jpg" height="200">  
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20assembly5.jpg" height="200">
 </a>
 <a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/FEDTTL_plug.jpg">
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FEDTTL_plug.jpg" height="200">  
