@@ -14,7 +14,7 @@
 *Note: make sure this is not plugged into the battery. If you need to modify code while running the system (or you want to see the serial debug output for trouble shooting, remove the red wire from the FTDI cable and power the system with the battery (or other power supply).*
 
 # Assemble the Hardware
-Latest assembly protocol (updated 09-24-16): https://github.com/KravitzLab/FED/blob/master/doc/FED%20Protocol%20092916.docx
+Latest assembly protocol (updated 09-29-16): https://github.com/KravitzLab/FED/raw/master/doc/FED%20Protocol%20092916.docx
 
 ## Electronics
 <a href="https://github.com/KravitzLab/FED/blob/master/hardware/SDFED_redPI.png">
