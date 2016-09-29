@@ -29,10 +29,6 @@ Latest assembly protocol (updated 09-24-16): https://github.com/KravitzLab/FED/r
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Arduino%20pro%20and%20shields.jpg" height="200">  
 </a>
 1. Mount Arduino Pro inside the base using steel mounting screws. Stack data logging shield on top.  
-1.  Create a ground line using a row on the prototyping area of the motor shield by soldering a piece of stripped wire from the peripheral ground (near D13) along the row of through holes.  
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/Motor%20ground.png">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Motor%20ground.png" height="200">  
-</a>
 
 <b> External power button</b><br>
 *Note: a latching metal pushbutton has five connections: power, ground, normally closed (NC1), normally open (NO1), and common (C1).*  
@@ -70,6 +66,8 @@ Latest assembly protocol (updated 09-24-16): https://github.com/KravitzLab/FED/r
 <a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/Powerboost1.jpg">
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Powerboost1.jpg" height="200">   
 </a>
+
+2. Connect the extra ground pin on the Boost board to a ground on the Motor Shield with a 10cm wire.
 
 ## Enclosure
 
