@@ -5,6 +5,10 @@
 ## I'm having trouble printing FED
 + See our tips at: https://github.com/KravitzLab/FED/wiki/3D-Printed-Components
 
+## I can't upload the Arduino sketch
++ libraries
++ FTDI cable - is it working? Do you have the drivers? Tutorial on FTDI Friend [here](https://learn.adafruit.com/ftdi-friend/overview)  
+
 ## FED is not turning on
 + Make sure battery is charged - the blue LED on the Boost board should be illuminated, and the LED in the power switch should illuminate when depressed.  If either/both of these remains un-lit, check connections and make sure battery is charged.  The Boost contains a battery charging circuit, just plug it in via the microUSB port to charge the battery.<p>
 
