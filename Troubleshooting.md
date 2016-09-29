@@ -14,5 +14,9 @@
 + Check that the pellet disk can spin freely - if it is not able to spin freely make sure there are no stray plastic bits from the print that are interfering with its movement. 
 + Make sure the IR beam in the pellet well is clear.  If there is a pellet or pellet debris in the well the motor will not turn.
 
+## I finished collecting data, but don't see a CSV file
+
+## My CSV file has timestamps with the wrong date
+
 ## FED sometimes dispenses 2 pellets, or the pellet "jumps" out of the well during dispensing
 + In our experience this happens ~5% of the time, and we are working to reduce this number. Making sure FED is level in the cage, and the pellet well is positioned correctly.  
