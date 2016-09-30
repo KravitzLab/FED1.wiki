@@ -1,30 +1,41 @@
 ```
-Page under construction
+**Page under construction**
 ```
 
 Note: An Excel spreadsheet listing all parts is also available: https://github.com/KravitzLab/FED/raw/master/doc/FED%20Github%20BoM.xlsx
 
 ## Electronics (order one per feeder):
+####Sparkfun
+Item | Quantity | URL
+-----|:--------:| -----
+**Arduino Pro** | 1 | https://www.sparkfun.com/products/10915
+**Stackable headers (Arduino Pro)** | 1 | https://www.sparkfun.com/products/10007
+**Stackable headers (data logger)** | 1 | https://www.sparkfun.com/products/11417
+**Male headers (motor shield)** | 1 | https://www.sparkfun.com/products/116
+**Photointerrupter (GP1A57HRJ00F)** | 1 | https://www.sparkfun.com/products/9299
+**Photointerrupter breakout board** | 1 | https://www.sparkfun.com/products/9322  
 
-Item | Quantitiy | URL
------| ----- | -----
-**Arduino Pro** | 1 | https://www.sparkfun.com/products/10915 
-* Sparkfun 
-  + Arduino Pro: https://www.sparkfun.com/products/10915 
-  + Header pins for the Arduino Pro: https://www.sparkfun.com/products/10007 
-  + Header pins for the motor shield: https://www.sparkfun.com/products/11417
-  + Header pins for the datalogging shield: https://www.sparkfun.com/products/11417
-  + Photo Interrupter (GP1A57HRJ00F): https://www.sparkfun.com/products/9299
-  + Photo Interrupter breakout board: https://www.sparkfun.com/products/9322
-  + FTDI cable for programming the boards: https://www.sparkfun.com/products/9718 
+####Adafruit
+Item | Quantity | URL
+-----|:--------:|-----
+**FTDI Friend + extras - v.10**| 1 | https://www.adafruit.com/product/284
+**Datalogging shield** | 1 | https://www.adafruit.com/products/1141
+**SD card** | 1 | https://www.adafruit.com/products/102
+**Stepper motor** | 1 | https://www.adafruit.com/products/858
+**ON/OFF switch** | 1 | https://www.adafruit.com/products/916
+**Motor shield v2** | 1 | https://www.adafruit.com/product/1438
+**Powerboost charger** | 1 | https://www.adafruit.com/products/2465
+**3.7V 4400mAh LiPo** | 1 | https://www.adafruit.com/products/354 
+*Note an alternative supplier for shipments outside of the US: http://www.all-battery.com/Li-Ion186503.7V4400mAhBattery-31000.aspx)*
+
 * Adafruit
   + Datalogging shield with on-board RTC:  https://www.adafruit.com/products/1141 
   + SD card: https://www.adafruit.com/products/102
   + Stepper motor: https://www.adafruit.com/products/858 
-  + External power button: https://www.adafruit.com/products/482
+  + ON/OFF switch: https://www.adafruit.com/products/482
   + Motor shield *v2*: https://www.adafruit.com/product/1438
   + LiPo boost circuit and recharger: https://www.adafruit.com/products/2465
-  + 4400 mAh LiPo: https://www.adafruit.com/products/354  
+  + 4400 mAh 3.7V LiPo: https://www.adafruit.com/products/354  
 **Note an alternative supplier for shipments outside of the US: http://www.all-battery.com/Li-Ion186503.7V4400mAhBattery-31000.aspx)
 
 ## Hardware and wires:
