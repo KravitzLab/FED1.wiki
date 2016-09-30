@@ -1,6 +1,14 @@
+```
+Page under construction
+```
+
 Note: An Excel spreadsheet listing all parts is also available: https://github.com/KravitzLab/FED/raw/master/doc/FED%20Github%20BoM.xlsx
 
 ## Electronics (order one per feeder):
+
+Item | Quantitiy | URL
+-----| ----- | -----
+**Arduino Pro** | 1 | https://www.sparkfun.com/products/10915 
 * Sparkfun 
   + Arduino Pro: https://www.sparkfun.com/products/10915 
   + Header pins for the Arduino Pro: https://www.sparkfun.com/products/10007 
