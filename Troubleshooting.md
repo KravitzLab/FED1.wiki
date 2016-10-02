@@ -25,7 +25,7 @@
 ```
 
 ### My CSV file has timestamps with the wrong date
-+
++ Update the on-board RTC on the data logger shield.
 
 ### FED sometimes dispenses 2 pellets, or the pellet "jumps" out of the well during dispensing
 + In our experience this happens ~5% of the time, and we are working to reduce this number. Making sure FED is level in the cage, and the pellet well is positioned correctly.  
