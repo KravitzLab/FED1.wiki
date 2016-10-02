@@ -1,6 +1,6 @@
                  Page under construction (:
 
-## I finished assembling FED, but it's not working! What's wrong?
+# FED isn't working! What's wrong?
 
 ### I'm having trouble printing FED  
 + See our tips at: https://github.com/KravitzLab/FED/wiki/3D-Printed-Components
