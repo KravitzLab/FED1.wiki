@@ -91,7 +91,9 @@ Latest assembly protocol (updated 09-29-16): https://github.com/KravitzLab/FED/r
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20assembly1.jpg" height="200">  
 </a>
 *Note: the second argument in the line of code below corresponds to which motor port is used (1=M1,M2 or 2=M3,M4).*  
-`Adafruit_StepperMotor*gPtrToStepper=gMotorShield.getStepper(MOTOR_STEPS_PER_REVOLUTION,2);`   
+```C
+Adafruit_StepperMotor*gPtrToStepper=gMotorShield.getStepper(MOTOR_STEPS_PER_REVOLUTION,2);
+```   
 
 <b> External power button and BNC output cable</b><br>
 
