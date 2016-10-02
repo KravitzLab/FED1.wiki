@@ -1,26 +1,26 @@
                  Page under construction (:
 
-# I finished assembling FED, but it's not working! What's wrong?
+## I finished assembling FED, but it's not working! What's wrong?
 
-## I'm having trouble printing FED
+### I'm having trouble printing FED  
 + See our tips at: https://github.com/KravitzLab/FED/wiki/3D-Printed-Components
 
-## I can't upload the Arduino sketch
+### I can't upload the Arduino sketch
 + libraries
 + FTDI cable - is it working? Do you have the drivers? Tutorial on FTDI Friend [here](https://learn.adafruit.com/ftdi-friend/overview)  
 
-## FED is not turning on
+### FED is not turning on
 + Make sure battery is charged - the blue LED on the Boost board should be illuminated, and the LED in the power switch should illuminate when depressed.  If either/both of these remains un-lit, check connections and make sure battery is charged.  The Boost contains a battery charging circuit, just plug it in via the microUSB port to charge the battery.<p>
 
-## FED is on but motor is not turning
+### FED is on but motor is not turning
 + Is the SD card inserted?  FED will remain unresponsive if an SD card is not inserted.<br>
 + If SD card is inserted, check the connections to the motor shield.  The motor shield has connection blocks for two stepper motors. There is an argument in the code that is set to use the M1/M2 connections.  If the stepper is hooked up to M3/M4 try switching them over.
 + Check that the pellet disk can spin freely - if it is not able to spin freely make sure there are no stray plastic bits from the print that are interfering with its movement. 
 + Make sure the IR beam in the pellet well is clear.  If there is a pellet or pellet debris in the well the motor will not turn.
 
-## I finished collecting data, but don't see a CSV file
+### I finished collecting data, but don't see a CSV file
 
-## My CSV file has timestamps with the wrong date
+### My CSV file has timestamps with the wrong date
 
-## FED sometimes dispenses 2 pellets, or the pellet "jumps" out of the well during dispensing
+### FED sometimes dispenses 2 pellets, or the pellet "jumps" out of the well during dispensing
 + In our experience this happens ~5% of the time, and we are working to reduce this number. Making sure FED is level in the cage, and the pellet well is positioned correctly.  
