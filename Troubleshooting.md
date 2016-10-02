@@ -19,6 +19,10 @@
 + Make sure the IR beam in the pellet well is clear.  If there is a pellet or pellet debris in the well the motor will not turn.
 
 ### I finished collecting data, but don't see a CSV file
++ The current script is set to allow users to define the CSV file name. Thus, each new datapoint will be appended to the end of that same file. Each time FED is powered on, or the code is reset, new data will be separated by a row of headers. If a new CSV file for each experiment is desired, make sure to change the line of code which defines the file name. 
+```C
+#define FILENAME "PELLET_Cage12.csv"
+```
 
 ### My CSV file has timestamps with the wrong date
 
