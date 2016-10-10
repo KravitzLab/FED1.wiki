@@ -1,7 +1,3 @@
-```
-**Page under construction**
-```
-
 Note: An Excel spreadsheet listing all parts is also available: https://github.com/KravitzLab/FED/raw/master/doc/FED%20Github%20BoM.xlsx
 
 ## Electronics (order one per feeder):
