@@ -9,8 +9,7 @@
 2. Download the Arduino code from: https://github.com/KravitzLab/FED/tree/master/fed-arduino
 3. Put the folders in the library directory in your IDE's library directory. If you are unfamiliar, see Adafruit's [tutorial on installing libraries](https://learn.adafruit.com/adafruit-all-about-arduino-libraries-install-use/arduino-libraries).
 4. Open the sketch (FED_SD.ino) in the Arduino IDE.
-5. Build the code.
-6. Upload the code to the Arduino Pro with the FTDI cable.  
+5. Compile and upload the code to the Arduino Pro with the FTDI cable.  
 *Note: make sure this is not plugged into the battery. If you need to modify code while running the system (or you want to see the serial debug output for trouble shooting, remove the red wire from the FTDI cable and power the system with the battery (or other power supply).*
 
 # Assemble the Hardware
