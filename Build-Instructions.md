@@ -6,7 +6,7 @@
 *Note: COM# will vary depending on which port is currently in use*
   + Set the board in the Arduino IDE (Tools > Board > Arduino Proard)
   + Set the processor (Tools > Processor > ATmega328 (5V, 16MHz))
-1. Clone the source code from github: https://github.com/KravitzLab/FED/tree/master/fed-arduino
+1. Download the Arduino code from: https://github.com/KravitzLab/FED/tree/master/fed-arduino
 1. Put the folders in the library directory in your IDE's library directory. If you are unfamiliar, see Adafruit's [tutorial on installing libraries](https://learn.adafruit.com/adafruit-all-about-arduino-libraries-install-use/arduino-libraries).
 1. Open the sketch (FED_SD.ino) in the Arduino IDE.
 1. Build the code.
