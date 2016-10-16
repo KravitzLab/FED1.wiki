@@ -1,4 +1,4 @@
-# Install the Software
+## Install the Software
 1. Install Arduino IDE 1.6.4 or later: https://www.arduino.cc/en/Main/Software
   + Stack the data logger shield on top of the Arduino Pro
   + Attach the Arduino Pro to the computer via the [FTDI](https://learn.adafruit.com/ftdi-friend/overview) cable  
