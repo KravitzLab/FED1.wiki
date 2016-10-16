@@ -132,7 +132,7 @@ Click [here](https://learn.sparkfun.com/tutorials/arduino-shields) for more info
 
 4. Fill food silo with 20mg food pellets.
 
-# Validation  
+## Validation  
 *Note: prior to powering on a FED system, ensure an SD card is inserted on the SD shield otherwise FED will not dispense pellets. Additionally, ensure power jumper on the motor shield (just above the power block) is in place.*  
 
 1. Power on FED with the power pushbutton and test device functionality by:
