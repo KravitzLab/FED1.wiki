@@ -5,7 +5,7 @@ FED Wiki Pages:
 + [How to build FED](https://github.com/KravitzLab/FED/wiki/Build-Instructions)  
     + [Software](https://github.com/KravitzLab/FED/wiki/Build-Instructions#install-the-software)  
     + [Electronics](https://github.com/KravitzLab/FED/wiki/Build-Instructions#electronics)
-    + [Hardware assembly](https://github.com/KravitzLab/FED/wiki/Build-Instructions#Hardware-assembly)
+    + [Hardware assembly](https://github.com/KravitzLab/FED/wiki/Build-Instructions#hardware-assembly)
     + [Validation](https://github.com/KravitzLab/FED/wiki/Build-Instructions#validation)
 + [How to analyze data](https://github.com/KravitzLab/FED/wiki/How-to-analyze-data)
 + [FAQ](https://github.com/KravitzLab/FED/wiki/F.A.Q.)
