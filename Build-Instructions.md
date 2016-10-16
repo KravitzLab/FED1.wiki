@@ -13,8 +13,8 @@
 *Note: make sure this is not plugged into the battery. If you need to modify code while running the system (or you want to see the serial debug output for trouble shooting, remove the red wire from the FTDI cable and power the system with the battery (or other power supply).*
 
 # Assemble the Hardware
-<b> # `**FIXME: INLINE PHOTOS COMING SOON - For now download the Word file for photos of each step:**`</b>
-<br>
+## FIXME: INLINE PHOTOS COMING SOON - For now download the Word file for photos of each step:
+<p>
 Latest assembly protocol with photos (updated 10-05-16): https://github.com/KravitzLab/FED/blob/master/doc/FED%20Protocol%20100516.docx
 
 ## Electronics
