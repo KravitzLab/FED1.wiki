@@ -6,11 +6,11 @@
 *Note: COM# will vary depending on which port is currently in use*
   + Set the board in the Arduino IDE (Tools > Board > Arduino Proard)
   + Set the processor (Tools > Processor > ATmega328 (5V, 16MHz))
-1. Download the Arduino code from: https://github.com/KravitzLab/FED/tree/master/fed-arduino
-1. Put the folders in the library directory in your IDE's library directory. If you are unfamiliar, see Adafruit's [tutorial on installing libraries](https://learn.adafruit.com/adafruit-all-about-arduino-libraries-install-use/arduino-libraries).
-1. Open the sketch (FED_SD.ino) in the Arduino IDE.
-1. Build the code.
-1. Upload the code to the Arduino Pro with the FTDI cable.  
+2. Download the Arduino code from: https://github.com/KravitzLab/FED/tree/master/fed-arduino
+3. Put the folders in the library directory in your IDE's library directory. If you are unfamiliar, see Adafruit's [tutorial on installing libraries](https://learn.adafruit.com/adafruit-all-about-arduino-libraries-install-use/arduino-libraries).
+4. Open the sketch (FED_SD.ino) in the Arduino IDE.
+5. Build the code.
+6. Upload the code to the Arduino Pro with the FTDI cable.  
 *Note: make sure this is not plugged into the battery. If you need to modify code while running the system (or you want to see the serial debug output for trouble shooting, remove the red wire from the FTDI cable and power the system with the battery (or other power supply).*
 
 # Assemble the Hardware
@@ -52,108 +52,85 @@ Click [here](https://learn.sparkfun.com/tutorials/arduino-shields) for more info
 
 <b> Photo-interrupter : </b>
 
+1. Solder photo-interrupter (the black part) to breakout board. 
 
-BNC output cable (optional)</b><br>
+2. Solder a 4.7K resistor to the front of the breakout board.
+
+3. Solder the male 3-pin connector “E” to the back of the breakout board: Red wire to PWR, Green wire to GND, and white wire to SGL.  
+
+4. Trim all loose wires on photo-interrupter break out board. 
+
+<b> Boost board </b>
+
+1. Solder the 2-pin female connector “A” to 5V and Ground pins on the boost board.
+  
+2. Solder the black wire from male connector “D” to the additional GND pin on the boost board.  
+
+<b> BNC output cable (optional)</b><br>
 *Note: if a BNC output is not desired, print a plug to cover the side hole.*  
 
-1. Solder a 7cm wire to the signal connection of the BNC female chassis mount connector and heat shrink connection. Solder another 7cm wire to the other ground ring.  
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/BNC.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/BNC.jpg" height="200"> 
-</a>
+1. Solder the 2-pin connector “C” to the terminals of a BNC cable (red wire to central pin, black wire to outside pin).  Note: for assembly, the 2-pin connector must fit through the nut on the BNC plug.  We use a smaller connector, or shave down the JST connector with a razor blade to make it fit.
 
-<b> Infrared Photo Interrupter</b><br>
+<b> Motor Shield </b>
 
- 1. Solder photointerrupter, a 4.7K resistor, and three long wires to the back of the breakout board (power, ground, and signal).  
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/Photointerrupter.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Photointerrupter.jpg" height="150">
-</a>
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/Photointerrupter%20resistor.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Photointerrupter%20resistor.jpg" height="150">
-</a>
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/Photointerrupter%20wired.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Photointerrupter%20wired.jpg" height="150">  
-</a>
+1. Twist the red and black wires of the female connector “B” together and solder to Vin.
 
-<b> Boost board</b><br>
+2. Solder the black wire of the female connector “C” to the ground pin next to ARef, and the red wire of this connector to pin 3.
 
-1. Solder the female half of the 2-pin connector to the 5V and ground pins on the boost board. More details on it [here](https://learn.adafruit.com/adafruit-powerboost-1000c-load-share-usb-charge-boost/overview)  
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/Powerboost1.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Powerboost1.jpg" height="200">   
-</a>
+3. Solder the black wire of the female connector “D” to the ground pin next to Vin.
 
-2. Connect the extra ground pin on the Boost board to a ground on the Motor Shield with a 10cm wire.
+4. Solder the green wire of the female connector “E” to the ground pin next to 5v, the red wire of this connector to 5v, and the white wire of this connector to pin 2.
 
-## Enclosure
+## Hardware assembly
+<b> Stepper motor and motor shield </b>
 
-<b> Stepper motor and motor shield</b><br>
+1. Secure the 5V stepper motor onto the 3D printed motor mount with two #6 x ¼” sheetmetal screws.
 
-1. Secure a 5V stepper motor onto the 3D printed motor mount with two self-drilling screws.  
-1. Insert rotating disk into motor mount and push down to securely attach to stepper motor shaft.  
-1. Twist on 3D printed food silo onto the motor mount, making sure the pellet leveler arm is over the hole in the motor mount.  
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/Stepper%20motor%20to%20mount.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Stepper%20motor%20to%20mount.jpg" height="200">
-</a>
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/Disk%20to%20motor%20mount.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Disk%20to%20motor%20mount.jpg" height="200">
-</a>
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/Food%20silo.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Food%20silo.jpg" height="200">  
-<a>
-1. Twist on connected pieces from above steps to the top of the printed base, with the stepper motor positioned towards the back of the base and the hole positioned in the front.  
-1. Connect outputs from the 5-pin cable connector on the stepper motor to the terminal block connectors on the motor shield: red to ground, orange and pink to one motor port (e.g., M3), and blue and yellow to the other port (e.g., M4). For more details, check out these tutorials on the [motor shield](https://learn.adafruit.com/adafruit-motor-shield/power-requirements) and [stepper motor](https://learn.adafruit.com/adafruit-arduino-lesson-16-stepper-motors/overview).  
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20assembly1.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20assembly1.jpg" height="200">  
-</a>
-*Note: the second argument in the line of code below corresponds to which motor port is used (1=M1,M2 or 2=M3,M4).*  
-```C
-Adafruit_StepperMotor*gPtrToStepper=gMotorShield.getStepper(MOTOR_STEPS_PER_REVOLUTION,2);
-```   
+2. Insert rotating disk into motor mount and push down to securely attach to stepper motor shaft. 
 
-<b> External power button and BNC output cable</b><br>
+3. Twist on 3D printed food silo onto the motor mount making sure the pellet leveler arm is over the hole in the motor mount.
 
-1. Insert power button from the outside in, on the right side of the 3D printed base. Secure button in place with hex nut.  
-1. Solder the signal wire (C1) to the voltage-in pin (Vin) on the motor shield.  
-1. Insert BNC from the outside in on the left side of 3D printed base. Screw ground ring and hex nut from the inside to secure in place.  
-1. Solder signal and ground wires from the BNC to D3 and ground on the motor shield, respectively.  
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20assembly2.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20assembly2.jpg" height="200">
-</a>
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20assembly5.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20assembly5.jpg" height="200">
-</a>
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/FEDTTL_plug.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FEDTTL_plug.jpg" height="200">  
-</a>
+4. Twist on connected pieces from above (steps 4.1.1 – 4.1.3) to the top of the printed base, with the stepper motor positioned towards the back of the base and the hole positioned in the front.
 
-<b> Infrared Photo Interrupter</b><br>
+5. Cut the 5-pin connector from the stepper motor wires and strip ~2mm from the end of each wire.
 
-1. Insert photointerrupter arms through the back of the food well. String the three wires through the front to the inside of the FED base. Secure the food well with two nylon machine screws and hex nuts.  
-1. Connect wires from the photointerrupter to the motor shield: signal, power, and ground from the photointerrupter to D2, 5V, and GND on the motor shield, respectively.  
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/Funnel%20back%20wired.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Funnel%20back%20wired.jpg" height="200">
-</a>
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/Front%20funnel.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Front%20funnel.jpg" height="200">
-</a>
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20funnel.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20funnel.jpg" height="200">  
-</a>
+6. Connect wires from stepper motor to the terminal block connectors on the motor shield: red to ground, orange and pink to one motor port (e.g., M1), and blue and yellow to the other motor port (e.g., M2).
 
-<b> Battery</b><br>
+<b> External power button </b>
 
-1. Connect a 3.7V battery pack to the DC/DC boost converter module via the JST 2-pin connection.  
-1. Supply power to the system by connecting the male and female 2-pin connectors.  
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20battery%20booster.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20battery%20booster.jpg" height="200">  
-</a>
+1. Remove the nut from the power button and insert the power button into the hole in the right side of the base. Secure button in place with hex nut. 
 
-Lastly, stack motor shield on top of the data logger and place all components inside the FED base. Slide the back cover closed to contain all electronics. Fill food silo with pellets and cap.  
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20back.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20back.jpg" height="200">
-</a>
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20back2.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20back2.jpg" height="200">  
-</a>
+<b> Photo-interrupter :</b>
+
+1. Place the photo-interrupter into its 3D printed housing. Note: use a heat gun to heat up the housing if the photo-interrupter won’t seat all the way in.
+
+2. String the 3-pin male connector “E” from the photo-interrupter (PWR, GND, and SGL) through the front middle hole of the 3D printed base.
+
+3. Secure the housing into the FED base with two 1” nylon screws and corresponding nuts.
+
+<b> BNC output plug (optional)</b>
+
+1. Insert BNC connector into hole on the left side of the FED base. Secure in place with nut.
+
+2. If BNC connector is not used, plug hole with the 3D printed plug.
+
+<b> Battery and boost board:</b>
+
+1. Connect 3.7V battery pack to the DC/DC boost converter module via the JST 2-pin connection.
+
+2. Mount Arduino Pro inside of the base with FTDI connections facing the power switch, using #4 x ¼” steel sheet metal screws.
+
+3. Screw the Boost board into the case using #2 x ¼” steel sheet metal screws.  Mount Boost with the micro-SD slot pointing down – FED can be charged through this port without opening the case.  
+
+<b> Almost done!  Connecting electronics and powering on FED </b>
+
+1. Connect the five connectors, “A” male to “A” female, “B” male to “B” female, etc.
+
+2. Place the battery inside the 3D printed base and slide the back cover closed.
+
+3. Slide on the 3D printed face plate.
+
+4. Fill food silo with 20mg food pellets.
 
 # Validation  
 *Note: prior to powering on a FED system, ensure an SD card is inserted on the SD shield otherwise FED will not dispense pellets. Additionally, ensure power jumper on the motor shield (just above the power block) is in place.*  
