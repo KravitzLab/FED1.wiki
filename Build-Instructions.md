@@ -14,7 +14,7 @@
 *Note: make sure this is not plugged into the battery. If you need to modify code while running the system (or you want to see the serial debug output for trouble shooting, remove the red wire from the FTDI cable and power the system with the battery (or other power supply).*
 
 # Assemble the Hardware
-Latest assembly protocol (updated 09-29-16): https://github.com/KravitzLab/FED/raw/master/doc/FED%20Protocol%20092916.docx
+Latest assembly protocol with photos (updated 10-05-16): https://github.com/KravitzLab/FED/blob/master/doc/FED%20Protocol%20100516.docx
 
 ## Electronics
 <a href="https://github.com/KravitzLab/FED/blob/master/hardware/SDFED_redPI.png">
@@ -22,24 +22,38 @@ Latest assembly protocol (updated 09-29-16): https://github.com/KravitzLab/FED/r
 </a>
 *Note: use heat shrink tubing to protect all soldered joints. Prior to soldering connections, slide a piece of shrink wrap tubing around one of the wires. After soldering the connection, center the tubing on the connection point and use a heat gun to shrink the tubing around the joint.*  
 
-<b> Arduino microcontroller and stackable shields</b><br>
+FIXME: PHOTOS COMING SOON - For now download Word file above for photos
 
-1. Solder stackable headers onto the top sides of the Arduino Pro and Adafruit data logging shield. Clip protruding wire from headers on the bottom of the Arduino Pro. Solder male headers onto an Arduino motor shield with pins protruding from the bottom. Click [here](https://learn.sparkfun.com/tutorials/arduino-shields) for more information on Arduino shields.  
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/Arduino%20pro%20and%20shields.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Arduino%20pro%20and%20shields.jpg" height="200">  
-</a>
-1. Mount Arduino Pro inside the base using steel mounting screws. Stack data logging shield on top.  
+<b> Preparing and labeling connectors </b>
+
+1. Prepare four 2-pin JST connector pairs and label both sides (male and female compliments) “A”, “B”, “C”, and “D”, respectively. Remove the red wire from both sides of connector pair “D”.
+ 
+2. Prepare one 3-pin JST connector pair and label both sides (male and female compliments) “E”.
+
+<b> Arduino Pro microcontroller and stackable shields</b><br>
+Click [here](https://learn.sparkfun.com/tutorials/arduino-shields) for more information on Arduino shields.  
+
+1. Solder female stackable headers with sockets on the top side of the microcontroller.  Clip protruding wire from headers on the bottom of the microcontroller.
+
+2. Solder female stackable headers with sockets on the top side of the SD data logging shield.  Leave protruding wires at bottom of the shield.
+
+3. Solder male headers onto the motor shield with pins protruding from the bottom. 
+
+4. Place coin cell battery into slot of SD shield to provide power to the real-time clock module.
+
+5. Jumper the Vin jumper on the motor shield (just above the power block), using the provided 2 pin jumper.
 
 <b> External power button</b><br>
 *Note: a latching metal pushbutton has five connections: power, ground, normally closed (NC1), normally open (NO1), and common (C1).*  
 
-1. Solder male half of the 2-pin connector to common (C1, red) and ground (black), and solder a 10cm wire to the (+) pin (this will provide power to the Arduino once the switch is depressed). Heat shrink all connections.  
-1. Add a short jumper wire between the (+) terminal and NO1 (this will illuminate the LED in the switch when FED is powered). Heat shrink all connections.   
-<a href="https://github.com/KravitzLab/FED/blob/master/doc/photos/Power%20button.jpg">
-<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/Power%20button.jpg" height="200">  
-</a>
+1. Solder the 2-pin male connector “A” to C1 (use red wire) and ground (use black wire). Heat-shrink all connections.
 
-<b> BNC output cable (optional)</b><br>
+2. Solder the 2-pin male connector “B” to + (use red wire) and NO1 (use black wire).  Heat-shrink all connections.
+
+<b> Photo-interrupter : </b>
+
+
+BNC output cable (optional)</b><br>
 *Note: if a BNC output is not desired, print a plug to cover the side hole.*  
 
 1. Solder a 7cm wire to the signal connection of the BNC female chassis mount connector and heat shrink connection. Solder another 7cm wire to the other ground ring.  
