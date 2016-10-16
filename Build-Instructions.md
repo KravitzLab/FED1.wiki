@@ -19,9 +19,9 @@ Latest assembly protocol with photos (updated 10-05-16): https://github.com/Krav
 <a href="https://github.com/KravitzLab/FED/blob/master/hardware/SDFED_redPI.png">
 <img src="https://github.com/KravitzLab/FED/blob/master/hardware/SDFED_redPI.png" width=700>  
 </a>
+<b> ## ``**FIXME: INLINE PHOTOS COMING SOON - For now download Word file above for photos of each step**``</b>
+<br>
 *Note: use heat shrink tubing to protect all soldered joints. Prior to soldering connections, slide a piece of shrink wrap tubing around one of the wires. After soldering the connection, center the tubing on the connection point and use a heat gun to shrink the tubing around the joint.*  
-
-<b> FIXME: INLINE PHOTOS COMING SOON - For now download Word file above for photos of each step</b>
 
 <b> Preparing and labeling connectors </b>
 
