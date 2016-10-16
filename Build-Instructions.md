@@ -21,7 +21,7 @@ Latest assembly protocol with photos (updated 10-05-16): https://github.com/Krav
 </a>
 *Note: use heat shrink tubing to protect all soldered joints. Prior to soldering connections, slide a piece of shrink wrap tubing around one of the wires. After soldering the connection, center the tubing on the connection point and use a heat gun to shrink the tubing around the joint.*  
 
-FIXME: PHOTOS COMING SOON - For now download Word file above for photos
+<b> FIXME: PHOTOS COMING SOON - For now download Word file above for photos</b>
 
 <b> Preparing and labeling connectors </b>
 
