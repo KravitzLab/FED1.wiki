@@ -12,7 +12,7 @@
 5. Compile and upload the code to the Arduino Pro with the FTDI cable.  
 *Note: make sure this is not plugged into the battery. If you need to modify code while running the system (or you want to see the serial debug output for trouble shooting, remove the red wire from the FTDI cable and power the system with the battery (or other power supply).*
 
-# Assemble the Hardware
+# Building FED
 ## FIXME: Inline photos coming soon! For now download the Word file for photos of each step:
 <p>
 Latest assembly protocol with photos (updated 10-05-16): https://github.com/KravitzLab/FED/blob/master/doc/FED%20Protocol%20100516.docx
@@ -82,6 +82,7 @@ Click [here](https://learn.sparkfun.com/tutorials/arduino-shields) for more info
 4. Solder the green wire of the female connector “E” to the ground pin next to 5v, the red wire of this connector to 5v, and the white wire of this connector to pin 2.
 
 ## Hardware assembly
+
 <b> Stepper motor and motor shield </b>
 
 1. Secure the 5V stepper motor onto the 3D printed motor mount with two #6 x ¼” sheetmetal screws.
