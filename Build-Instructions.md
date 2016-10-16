@@ -21,7 +21,7 @@ Latest assembly protocol with photos (updated 10-05-16): https://github.com/Krav
 </a>
 *Note: use heat shrink tubing to protect all soldered joints. Prior to soldering connections, slide a piece of shrink wrap tubing around one of the wires. After soldering the connection, center the tubing on the connection point and use a heat gun to shrink the tubing around the joint.*  
 
-<b> FIXME: PHOTOS COMING SOON - For now download Word file above for photos</b>
+<b> FIXME: INLINE PHOTOS COMING SOON - For now download Word file above for photos of each step</b>
 
 <b> Preparing and labeling connectors </b>
 
@@ -49,7 +49,7 @@ Click [here](https://learn.sparkfun.com/tutorials/arduino-shields) for more info
 
 2. Solder the 2-pin male connector “B” to + (use red wire) and NO1 (use black wire).  Heat-shrink all connections.
 
-<b> Photo-interrupter : </b>
+<b> Photo-interrupter </b>
 
 1. Solder photo-interrupter (the black part) to breakout board. 
 
@@ -99,7 +99,7 @@ Click [here](https://learn.sparkfun.com/tutorials/arduino-shields) for more info
 
 1. Remove the nut from the power button and insert the power button into the hole in the right side of the base. Secure button in place with hex nut. 
 
-<b> Photo-interrupter :</b>
+<b> Photo-interrupter</b>
 
 1. Place the photo-interrupter into its 3D printed housing. Note: use a heat gun to heat up the housing if the photo-interrupter won’t seat all the way in.
 
