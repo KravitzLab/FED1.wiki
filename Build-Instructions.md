@@ -13,14 +13,15 @@
 *Note: make sure this is not plugged into the battery. If you need to modify code while running the system (or you want to see the serial debug output for trouble shooting, remove the red wire from the FTDI cable and power the system with the battery (or other power supply).*
 
 # Assemble the Hardware
+<b> `**FIXME: INLINE PHOTOS COMING SOON - For now download the Word file for photos of each step:**`</b>
+<br>
 Latest assembly protocol with photos (updated 10-05-16): https://github.com/KravitzLab/FED/blob/master/doc/FED%20Protocol%20100516.docx
 
 ## Electronics
 <a href="https://github.com/KravitzLab/FED/blob/master/hardware/SDFED_redPI.png">
 <img src="https://github.com/KravitzLab/FED/blob/master/hardware/SDFED_redPI.png" width=700>  
 </a>
-<b> ## ``**FIXME: INLINE PHOTOS COMING SOON - For now download Word file above for photos of each step**``</b>
-<br>
+
 *Note: use heat shrink tubing to protect all soldered joints. Prior to soldering connections, slide a piece of shrink wrap tubing around one of the wires. After soldering the connection, center the tubing on the connection point and use a heat gun to shrink the tubing around the joint.*  
 
 <b> Preparing and labeling connectors </b>
