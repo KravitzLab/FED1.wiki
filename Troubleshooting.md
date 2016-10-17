@@ -28,4 +28,4 @@
 + Update the on-board RTC on the data logger shield.
 
 ### FED sometimes dispenses 2 pellets, or the pellet "jumps" out of the well during dispensing
-+ In our experience this happens ~5% of the time, and we are working to reduce this number. Making sure FED is level in the cage, and the pellet well is positioned correctly.  
++ Check that you have printed the latest parts from here: https://github.com/KravitzLab/FED/tree/master/3D_Printing_Files.  In older designs this happens ~5% of the time, while in the newest design we have reduced this to below 1% in our testing. Also make sure FED is level in the cage, and the pellet well is positioned correctly.  
