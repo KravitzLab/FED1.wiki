@@ -9,5 +9,5 @@ Click the links on the right to learn more.
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20front3.jpg" height="150">
 <img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/FED%20back2.jpg" height="150">
 
-### Hardware architecture block diagram
-![software block diagram](https://github.com/KravitzLab/FED/blob/master/doc/arduino-wiring-connection.jpg)
+### Hardware schematic
+![Hardware schematic](https://github.com/KravitzLab/FED/blob/master/hardware/SDFED_redPI.png)
