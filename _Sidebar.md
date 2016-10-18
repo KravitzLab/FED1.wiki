@@ -11,6 +11,6 @@ FED Wiki Pages:
 + [FAQ](https://github.com/KravitzLab/FED/wiki/F.A.Q.)
 + [Troubleshooting](https://github.com/KravitzLab/FED/wiki/Troubleshooting)
 + [Power considerations](https://github.com/KravitzLab/FED/wiki/Power-Considerations)
-+ [Variants](https://github.com/KravitzLab/FED/wiki/Variants) 
++ [FED Variants](https://github.com/KravitzLab/FED/wiki/Variants) 
 + [Help improve FED!](https://github.com/KravitzLab/FED/wiki/Help-improve-FED!)
 
