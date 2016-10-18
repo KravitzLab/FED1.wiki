@@ -1,16 +1,14 @@
 ## Install the Software
-1. Install Arduino IDE 1.6.4 or later: https://www.arduino.cc/en/Main/Software
-  + Stack the data logger shield on top of the Arduino Pro
-  + Attach the Arduino Pro to the computer via the [FTDI](https://learn.adafruit.com/ftdi-friend/overview) cable  
-  + Set the serial port in Arduino IDE (Tools > Port > COM#)  
-*Note: COM# will vary depending on which port is currently in use*
-  + Set the board in the Arduino IDE (Tools > Board > Arduino Proard)
-  + Set the processor (Tools > Processor > ATmega328 (5V, 16MHz))
+1. Install Arduino IDE (1.6.4 or later): https://www.arduino.cc/en/Main/Software
 2. Download the Arduino code from: https://github.com/KravitzLab/FED/tree/master/fed-arduino
-3. Install needed [libraries] (https://github.com/KravitzLab/FED/tree/master/fed-arduino/libraries). If you are unfamiliar, see Adafruit's [tutorial on installing libraries](https://learn.adafruit.com/adafruit-all-about-arduino-libraries-install-use/arduino-libraries).
-4. Open the sketch (FED_SD.ino) in the Arduino IDE.
-5. Compile and upload the code to the Arduino Pro with the FTDI cable.  
-*Note: make sure this is not plugged into the battery. If you need to modify code while running the system (or you want to see the serial debug output for trouble shooting, remove the red wire from the FTDI cable and power the system with the battery (or other power supply).*
+3. Install necessary [libraries] (https://github.com/KravitzLab/FED/tree/master/fed-arduino/libraries) in the Arduino IDE. If you are unfamiliar, see Adafruit's [tutorial on installing libraries](https://learn.adafruit.com/adafruit-all-about-arduino-libraries-install-use/arduino-libraries).
+4. Open the FED sketch in the Arduino IDE.
+5. Compile and upload the sketch to the Arduino Pro.  
+  + Attach the Arduino Pro to the computer via the [FTDI](https://learn.adafruit.com/ftdi-friend/overview) cable  
+  + Select the serial port in Arduino IDE (Tools > Port > COM#)  
+      *Note: COM# will vary depending on which port is currently in use*
+  + Choose the "Arduino Pro" board in the Arduino IDE (Tools > Board > Arduino Pro)
+  + Set the processor to "ATmega328 (5V, 16MHz)" (Tools > Processor > ATmega328 (5V, 16MHz))
 
 ## Electronics
 
