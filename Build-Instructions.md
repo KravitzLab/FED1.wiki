@@ -1,6 +1,6 @@
 ## Install the Software
 1. Install Arduino IDE (1.6.4 or later): https://www.arduino.cc/en/Main/Software
-2. Download the Arduino code from: https://github.com/KravitzLab/FED/tree/master/fed-arduino
+2. Download the latest FED sketch from: https://github.com/KravitzLab/FED/tree/master/fed-arduino
 3. Install necessary [libraries] (https://github.com/KravitzLab/FED/tree/master/fed-arduino/libraries) in the Arduino IDE. If you are unfamiliar, see Adafruit's [tutorial on installing libraries](https://learn.adafruit.com/adafruit-all-about-arduino-libraries-install-use/arduino-libraries).
 4. Open the FED sketch in the Arduino IDE.
 5. Compile and upload the sketch to the Arduino Pro.  
