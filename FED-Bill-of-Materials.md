@@ -21,9 +21,9 @@ Item | Quantity | URL
 **ON/OFF switch** | 1 | https://www.adafruit.com/products/916
 **Motor shield v2** | 1 | https://www.adafruit.com/product/1438
 **Powerboost charger** | 1 | https://www.adafruit.com/products/2465
+**3-pin JST connector** | 1 | https://www.adafruit.com/products/1663
+**2-pin JST connector** | 3 | https://www.adafruit.com/products/2880
 **3.7V 4400mAh LiPo** | 1 | https://www.adafruit.com/products/354 
-**3-pin JST connector | 1 | https://www.adafruit.com/products/1663
-**2-pin JST connector | 3 | https://www.adafruit.com/products/2880
 *Note an alternative battery supplier for shipments outside of the US: http://www.all-battery.com/Li-Ion186503.7V4400mAhBattery-31000.aspx)*
 
 ## Hardware and wires:  
