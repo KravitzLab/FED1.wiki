@@ -6,7 +6,8 @@ Page under construction (:
 Since feeding behavior typically occurs in bouts, a huge advantage of FED is the ability to record temporally informative instances of pellet retrieval in a home cage environment with minimal human interaction. Users can not only calculate gross measurements in feeding (light vs. dark cycle), but also analyze feeding microstructure such as number of meals and meal sizes. We have provided open-source [Python scripts](https://github.com/KravitzLab/FED/tree/master/FED-Python-scripts) with instructions to help get you started!
 
 ## What your data output looks like  
-TBD...
+1. Once the experiment is completed, create a folder and place all CSV files to be analyzed. An example CSV file may look like the one below:  
+<img src="https://github.com/KravitzLab/FED/blob/master/doc/photos/DataSample.PNG" height="200">
 
 ## Running Python in Anaconda
 1. [Download](https://www.continuum.io/downloads) the Anaconda platform to run the Python scripts.  
