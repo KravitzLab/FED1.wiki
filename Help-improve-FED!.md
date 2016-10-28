@@ -1,5 +1,3 @@
-                   Page under construction (:
-
 Unfortunately, FED is not perfect.  This page includes issues that we are actively working to improve. If you have an idea for how to address one (or want to contribute to a solution) we'd love to know about it!
 
 
