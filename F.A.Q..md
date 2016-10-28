@@ -1,5 +1,3 @@
-                 Page under construction (:
-
 <b>Is FED patentable?</b><br>
 We get asked this a lot, and the short answer is "no, FED is not patentable." But even if it were, there are several reasons that we prefer keeping FED open source.
 
