@@ -1,13 +1,11 @@
-                 Page under construction (:
-
 # FED isn't working! What's wrong?
 
 ### I'm having trouble printing FED  
 + See our tips at: https://github.com/KravitzLab/FED/wiki/3D-Printed-Components
 
 ### I can't upload the Arduino sketch
-+ libraries
-+ FTDI cable - is it working? Do you have the drivers? Tutorial on FTDI Friend [here](https://learn.adafruit.com/ftdi-friend/overview)  
++ Make sure you have all necessary Arduino libraries downloaded and in the right directory. If you are unfamiliar with this process, Arduino has a fantastic tutorial [here](https://www.arduino.cc/en/Guide/Libraries).  
++ To upload your sketch onto the microcontroller, you have to use a FTDI cable. Make sure that it is working correctly and all the drivers are installed. The first time the FTDI is connected to a computer, drivers are usually installed automatically. If this is the source of problems, a tutorial on using FTDI Friend [here](https://learn.adafruit.com/ftdi-friend/overview)  
 
 ### FED is not turning on
 + Make sure battery is charged - the blue LED on the Boost board should be illuminated, and the LED in the power switch should illuminate when depressed.  If either/both of these remains un-lit, check connections and make sure battery is charged.  The Boost contains a battery charging circuit, just plug it in via the microUSB port to charge the battery.<p>
