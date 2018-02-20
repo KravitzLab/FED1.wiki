@@ -1,7 +1,7 @@
 Note: An Excel spreadsheet listing all parts is also available: https://github.com/KravitzLab/FED/raw/master/doc/FED%20Github%20BoM.xlsx
 
 ## Electronics (order one per feeder):
-####Sparkfun
+#### Sparkfun:
 Item | Quantity | URL
 -----|:--------:| -----
 **Arduino Pro** | 1 | https://www.sparkfun.com/products/10915
@@ -11,7 +11,7 @@ Item | Quantity | URL
 **Photointerrupter (GP1A57HRJ00F)** | 1 | https://www.sparkfun.com/products/9299
 **Photointerrupter breakout board** | 1 | https://www.sparkfun.com/products/9322  
 
-####Adafruit
+#### Adafruit:
 Item | Quantity | URL
 -----|:--------:|-----
 **FTDI Friend + extras - v.10**| 1 | https://www.adafruit.com/product/284
@@ -24,6 +24,7 @@ Item | Quantity | URL
 **3-pin JST connector** | 1 | https://www.adafruit.com/products/1663
 **2-pin JST connector** | 3 | https://www.adafruit.com/products/2880
 **3.7V 4400mAh LiPo** | 1 | https://www.adafruit.com/products/354 
+
 *Note an alternative battery supplier for shipments outside of the US: http://www.all-battery.com/Li-Ion186503.7V4400mAhBattery-31000.aspx)*
 
 ## Hardware and wires:  
